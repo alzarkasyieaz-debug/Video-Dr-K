@@ -185,16 +185,16 @@ S = []  # visual track, back to back
 add = S.append
 # 0:00-0:18 opening: the venue, the people
 add(B(V + "211521.mp4", 180.0, 3.6, z=[1.0, 1.08], lx=420, ly=950, px=460, py=1000, pz=1.15))   # stage + banner
-add(B(V + "202731.mp4", 0.5, 3.4, z=[1.0, 1.06], ly=1250, py=1100))                             # hall full of students
+add(B(V + "202731.mp4", 0.5, 3.4, z=[1.0, 1.06], ly=1560, py=1100))                             # hall full of students
 add(B(V + "203028.mp4", 5.0, 3.4, z=[1.02, 1.08], ly=1050))                                     # students in prayer
 add(B(V + "203125.mp4", 4.0, 3.2, z=[1.0, 1.06], ly=1150))                                      # parents
 add(B(V + "203105.mp4", 3.0, 2.8, z=[1.0, 1.06], ly=1050))                                      # teachers
 add(B(V + "201747.mp4", 1.0, 1.6, z=[1.0, 1.04], ly=1000))                                      # the door opens
 # 0:18-0:32 arrival under the title
-add(B(V + "201747.mp4", 7.0, 4.6, z=[1.0, 1.05], ly=1050, lx=600))                              # red carpet
+add(B(V + "201747.mp4", 7.0, 4.6, z=[1.0, 1.05], ly=640, lx=600))                              # red carpet
 add(B("MVIMG_20261203_201807.jpg", 0, 3.2, z=[1.0, 1.07], lmode="fit"))                         # YB smiling
-add(B(V + "201747.mp4", 22.0, 3.0, z=[1.0, 1.05], ly=900))                                      # greets a family
-add(B(V + "202608.mp4", 0.5, 3.2, z=[1.0, 1.05], ly=1150, lx=600))                             # seated, at ease
+add(B(V + "201747.mp4", 22.0, 3.0, z=[1.0, 1.05], ly=620))                                      # greets a family
+add(B(V + "202608.mp4", 0.5, 3.2, z=[1.0, 1.05], ly=700, lx=600))                             # seated, at ease
 # S1 32.0- ayat
 s1a, s1b, s1at, s1t = placed["S1"]
 add(M("S1", 32.0, 40.0, z=[1.0, 1.05], **YB_L, **YB_P))
