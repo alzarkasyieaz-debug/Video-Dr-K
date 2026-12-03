@@ -185,7 +185,7 @@ S = []  # visual track, back to back
 add = S.append
 # 0:00-0:18 opening: the venue, the people
 add(B(V + "211521.mp4", 180.0, 3.6, z=[1.0, 1.08], lx=420, ly=950, px=460, py=1000, pz=1.15))   # stage + banner
-add(B(V + "202731.mp4", 0.5, 3.4, z=[1.0, 1.06], ly=1560, py=1100))                             # hall full of students
+add(B(V + "202030.mp4", 10.0, 3.4, z=[1.0, 1.06], ly=1600))                             # hall full of students
 add(B(V + "203028.mp4", 5.0, 3.4, z=[1.02, 1.08], ly=1050))                                     # students in prayer
 add(B(V + "203125.mp4", 4.0, 3.2, z=[1.0, 1.06], ly=1150))                                      # parents
 add(B(V + "203105.mp4", 3.0, 2.8, z=[1.0, 1.06], ly=1050))                                      # teachers
@@ -222,7 +222,7 @@ add(M("S3", s3at + 21.3, s3at + 25.0, z=[1.0, 1.05], **YB_L, **YB_P))
 add(B(V + "203447.mp4", 3.0, round(s3t + 0.3 - (s3at + 25.0), 3), z=[1.0, 1.06], ly=900, px=520))  # boy on stage
 # S4 ibu bapa
 s4a, s4b, s4at, s4t = placed["S4"]
-add(B(V + "203125.mp4", 0.5, round(s4at + 3.5 - (s3t + 0.3), 3), z=[1.0, 1.06], ly=1150))
+add(B(V + "203125.mp4", 6.0, round(s4at + 3.5 - (s3t + 0.3), 3), z=[1.0, 1.06], ly=1000))
 add(M("S4", s4at + 3.5, s4at + 10.0, z=[1.0, 1.05], **YB_L, **YB_P))
 add(B("MVIMG_20261203_201811.jpg", 0, 3.5, z=[1.0, 1.07], lmode="fit"))
 add(M("S4", s4at + 13.5, s4at + 20.0, z=[1.02, 1.08], **CLOSE))
@@ -232,7 +232,7 @@ add(M("S4", s4at + 23.5, s4t, z=[1.0, 1.05], **YB_L, **YB_P))
 s7a, s7b, s7at, s7t = placed["S7"]
 add(B(V + "202433.mp4", 10.0, round(s7at + 2.0 - s4t, 3), z=[1.0, 1.05], ly=1150))
 add(M("S7", s7at + 2.0, s7at + 8.5, z=[1.0, 1.05], **YB_L, **YB_P))
-add(B(V + "202731.mp4", 1.0, 3.5, z=[1.0, 1.06], ly=1250, py=1100))
+add(B(V + "202030.mp4", 15.0, 3.5, z=[1.0, 1.06], ly=1150))
 add(M("S7", s7at + 12.0, s7at + 17.0, z=[1.02, 1.08], **CLOSE))
 add(B(V + "203028.mp4", 26.0, 3.5, z=[1.02, 1.08], ly=1050))
 add(M("S7", s7at + 20.5, s7t, z=[1.0, 1.05], **YB_L, **YB_P))
