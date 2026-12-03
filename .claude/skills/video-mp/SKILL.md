@@ -37,7 +37,7 @@ Also `<episode>/REVIEW.md` (creative calls, what was measured vs. looked at, wea
    Then put the recording in `<episode>/assets/source/`.
 3. **Map the recording.** Make a 1-frame-per-30 s contact sheet and run scene detection to find who speaks when (MP / minister / follow-up). Read the nameplate or label at full resolution.
 4. **Transcribe the MP's parts only**, with whisper large-v3 in Malay. Use `NODE_USE_ENV_PROXY=1`. Cut a 16 kHz wav per part; 17 minutes of full large-v3 is too slow on this machine. Copy each result to `assets/source/<part>.json` straight away, because the CLI overwrites `transcript.json`. A fast `small` pass on the other speakers is fine for context, but **re-check any number** with large-v3.
-5. **Choose 4–6 complete sentences** (60–90 s total) on this spine: **hook** (the strongest line, 6–10 s) → **issue/facts** → **problem** → **proposal** → **climax/target**. Then the end card (6.5 s). A short source (< 60 s) plays uncut after a hook that repeats its best line.
+5. **Length.** If the person asks for the full exchange ("penuh", YB + jawapan menteri), keep every word of both and drop only the Speaker's lines. Otherwise **choose 4–6 complete sentences** (60–90 s total) on this spine: **hook** (the strongest line, 6–10 s) → **issue/facts** → **problem** → **proposal** → **climax/target**. Then the end card (6.5 s). A short source (< 60 s) plays uncut after a hook that repeats its best line.
 6. **Write `episode.json`** (schema below). Set `text` per segment to the corrected sentence. The word count must equal whisper's count for that time range; `a|b` splits one whisper word. Place the 3:4 crop over the speaker, excluding any burned-in label bar, and measure `face` (centre of eyes/nose) in the 1080×1440 plate.
 7. **Build.**
    ```bash
@@ -58,14 +58,14 @@ Every time is **source seconds** (the whisper clock). The engine converts these 
 | --- | --- |
 | `source`, `crop [w,h,x,y]` (3:4), `face [x,y]` (in the 1080×1440 plate) | Footage and framing |
 | `gain_db` (cut-time), `speech_volume` (render-time) | Loudness |
-| `grade` | media-treatment payload (Natural Portrait; lift exposure/shadows for dim Kamar Khas footage) |
+| `grade` | media-treatment payload (Natural Portrait; lift exposure/shadows for dim Kamar Khas footage). `null` = no WebGL grade, about 3× faster render (use for long or well-lit footage) |
 | `location`, `location_lt`, `mp {name, name_lines, seat}` | Labels |
 | `transcripts [{file, offset}]` | Whisper JSONs; `offset` = where that wav starts in the recording |
 | `keywords` | Words that stay yellow and pop in captions |
-| `segments[]` | `id`, `src [a,b]`, `energy` (`high` = 3-word captions), `text`, `camera[]`, `sfx[]`, `cards[]` |
+| `segments[]` | `id`, `src [a,b]`, `energy` (`high` = 3-word captions), `text`, `camera[]`, `sfx[]`, `cards[]`; optional `crop`/`face` (another speaker, e.g. the minister), `freeze_at` (picture = held frame at that source time, sound = the real range: covers broadcast crest cards and split screens), `continue: true` (audio carries straight on from the previous segment: no dip cut, no whoosh, no audio fade) |
 | `camera[]` | `{at, scale, fy?, to?, fy_to?, move?}`: a hard cut to a framing at `at`, optional linear push to `to`; `move` = eased 1 s reframe instead of a cut. Wide is 1.36; punch-ins 1.6–1.86 |
 | `sfx[]` | `{file: impact-bass-1 \| impact-bass-2 \| whoosh-short, at, volume}`; the engine aligns the file's peak to `at`. Whooshes at seams and the end-card hit are automatic |
-| `cards[]` | `{start, end, kicker, pill?, rows[]}` or `{type: "lowerthird", start, end}` |
+| `cards[]` | `{start, end, kicker, pill?, rows[]}` or `{type: "lowerthird", start, end, name?, seat?, loc?}` (overrides label someone other than the MP) |
 | rows | `big {size, lines[[{t, at?, c?}]]}` mask-rise per word · `small {size, words[], italic?, quote?}` dim→lit per word · `stats {items[{num, at, unit, unit_at}]}` · `num {num, at, size, c, lead?, side[]}` · `list {items[], at, highlight, highlight_at}` · `chip {t, at}` · `foot {html, at}` |
 | `end` | `{duration, quote? (html), box_title?, bullets[] (html), credit}` |
 

@@ -1,0 +1,398 @@
+[
+  {
+    "text": "Soalan",
+    "start": 0,
+    "end": 0.52,
+    "id": "w0"
+  },
+  {
+    "text": "nombor",
+    "start": 0.52,
+    "end": 1.04,
+    "id": "w1"
+  },
+  {
+    "text": "3",
+    "start": 1.04,
+    "end": 1.34,
+    "id": "w2"
+  },
+  {
+    "text": "dah",
+    "start": 1.34,
+    "end": 1.62,
+    "id": "w3"
+  },
+  {
+    "text": "diajukan",
+    "start": 1.62,
+    "end": 2.26,
+    "id": "w4"
+  },
+  {
+    "text": "oleh",
+    "start": 2.26,
+    "end": 2.59,
+    "id": "w5"
+  },
+  {
+    "text": "Yang",
+    "start": 2.59,
+    "end": 2.83,
+    "id": "w6"
+  },
+  {
+    "text": "Bumat",
+    "start": 2.83,
+    "end": 3.09,
+    "id": "w7"
+  },
+  {
+    "text": "Bangi",
+    "start": 3.11,
+    "end": 3.42,
+    "id": "w8"
+  },
+  {
+    "text": "tadi",
+    "start": 3.42,
+    "end": 3.7,
+    "id": "w9"
+  },
+  {
+    "text": "Saya",
+    "start": 3.7,
+    "end": 4.05,
+    "id": "w10"
+  },
+  {
+    "text": "pergi",
+    "start": 4.08,
+    "end": 4.52,
+    "id": "w11"
+  },
+  {
+    "text": "ke",
+    "start": 4.52,
+    "end": 4.7,
+    "id": "w12"
+  },
+  {
+    "text": "soalan",
+    "start": 4.7,
+    "end": 5.24,
+    "id": "w13"
+  },
+  {
+    "text": "nombor",
+    "start": 5.24,
+    "end": 5.78,
+    "id": "w14"
+  },
+  {
+    "text": "4",
+    "start": 5.78,
+    "end": 6.1,
+    "id": "w15"
+  },
+  {
+    "text": "Saya",
+    "start": 6.1,
+    "end": 6.44,
+    "id": "w16"
+  },
+  {
+    "text": "jemput",
+    "start": 6.45,
+    "end": 6.94,
+    "id": "w17"
+  },
+  {
+    "text": "Yang",
+    "start": 6.94,
+    "end": 7.26,
+    "id": "w18"
+  },
+  {
+    "text": "Bumat",
+    "start": 7.29,
+    "end": 7.7,
+    "id": "w19"
+  },
+  {
+    "text": "Parit",
+    "start": 7.7,
+    "end": 8.18,
+    "id": "w20"
+  },
+  {
+    "text": "Terima",
+    "start": 8.18,
+    "end": 8.86,
+    "id": "w21"
+  },
+  {
+    "text": "kasih",
+    "start": 8.86,
+    "end": 9.43,
+    "id": "w22"
+  },
+  {
+    "text": "Tuan",
+    "start": 9.43,
+    "end": 9.87,
+    "id": "w23"
+  },
+  {
+    "text": "Ibu",
+    "start": 9.88,
+    "end": 10.2,
+    "id": "w24"
+  },
+  {
+    "text": "Tua",
+    "start": 10.21,
+    "end": 10.6,
+    "id": "w25"
+  },
+  {
+    "text": "Kepekan",
+    "start": 10.6,
+    "end": 11.24,
+    "id": "w26"
+  },
+  {
+    "text": "Parit",
+    "start": 11.24,
+    "end": 11.7,
+    "id": "w27"
+  },
+  {
+    "text": "membeli",
+    "start": 11.7,
+    "end": 12.35,
+    "id": "w28"
+  },
+  {
+    "text": "ketupat",
+    "start": 12.35,
+    "end": 13.04,
+    "id": "w29"
+  },
+  {
+    "text": "Singgah",
+    "start": 13.04,
+    "end": 13.7,
+    "id": "w30"
+  },
+  {
+    "text": "sebentar",
+    "start": 13.7,
+    "end": 14.46,
+    "id": "w31"
+  },
+  {
+    "text": "di",
+    "start": 14.46,
+    "end": 14.66,
+    "id": "w32"
+  },
+  {
+    "text": "rumah",
+    "start": 14.66,
+    "end": 15.14,
+    "id": "w33"
+  },
+  {
+    "text": "Pak",
+    "start": 15.14,
+    "end": 15.43,
+    "id": "w34"
+  },
+  {
+    "text": "Bakri",
+    "start": 15.43,
+    "end": 15.94,
+    "id": "w35"
+  },
+  {
+    "text": "Mohon",
+    "start": 15.94,
+    "end": 16.31,
+    "id": "w36"
+  },
+  {
+    "text": "dijawab",
+    "start": 16.32,
+    "end": 16.85,
+    "id": "w37"
+  },
+  {
+    "text": "soalan",
+    "start": 16.85,
+    "end": 17.31,
+    "id": "w38"
+  },
+  {
+    "text": "saya",
+    "start": 17.31,
+    "end": 17.61,
+    "id": "w39"
+  },
+  {
+    "text": "nombor",
+    "start": 17.61,
+    "end": 18.07,
+    "id": "w40"
+  },
+  {
+    "text": "4",
+    "start": 18.07,
+    "end": 18.38,
+    "id": "w41"
+  },
+  {
+    "text": "Wahai",
+    "start": 18.38,
+    "end": 18.77,
+    "id": "w42"
+  },
+  {
+    "text": "sahabat",
+    "start": 18.8,
+    "end": 19.36,
+    "id": "w43"
+  },
+  {
+    "text": "kekanda",
+    "start": 19.36,
+    "end": 19.93,
+    "id": "w44"
+  },
+  {
+    "text": "menteri",
+    "start": 19.93,
+    "end": 20.53,
+    "id": "w45"
+  },
+  {
+    "text": "Terima",
+    "start": 20.58,
+    "end": 20.93,
+    "id": "w46"
+  },
+  {
+    "text": "kasih",
+    "start": 20.96,
+    "end": 21.26,
+    "id": "w47"
+  },
+  {
+    "text": "Silakan",
+    "start": 21.26,
+    "end": 21.77,
+    "id": "w48"
+  },
+  {
+    "text": "Yang",
+    "start": 21.77,
+    "end": 22.06,
+    "id": "w49"
+  },
+  {
+    "text": "Bumat",
+    "start": 22.06,
+    "end": 22.4,
+    "id": "w50"
+  },
+  {
+    "text": "Menteri",
+    "start": 22.41,
+    "end": 22.96,
+    "id": "w51"
+  },
+  {
+    "text": "Tak",
+    "start": 22.98,
+    "end": 23.44,
+    "id": "w52"
+  },
+  {
+    "text": "sempat",
+    "start": 23.44,
+    "end": 24.35,
+    "id": "w53"
+  },
+  {
+    "text": "nak",
+    "start": 24.35,
+    "end": 24.8,
+    "id": "w54"
+  },
+  {
+    "text": "prepare",
+    "start": 24.81,
+    "end": 25.92,
+    "id": "w55"
+  },
+  {
+    "text": "untuk",
+    "start": 25.92,
+    "end": 26.2,
+    "id": "w56"
+  },
+  {
+    "text": "jawab",
+    "start": 26.2,
+    "end": 26.47,
+    "id": "w57"
+  },
+  {
+    "text": "soalan",
+    "start": 26.48,
+    "end": 26.83,
+    "id": "w58"
+  },
+  {
+    "text": "adinda",
+    "start": 26.83,
+    "end": 27.32,
+    "id": "w59"
+  },
+  {
+    "text": "saya",
+    "start": 27.33,
+    "end": 27.68,
+    "id": "w60"
+  },
+  {
+    "text": "izinkan",
+    "start": 27.68,
+    "end": 29.9,
+    "id": "w61"
+  },
+  {
+    "text": "saya",
+    "start": 29.9,
+    "end": 30.27,
+    "id": "w62"
+  },
+  {
+    "text": "Tuan",
+    "start": 30.28,
+    "end": 31.28,
+    "id": "w63"
+  },
+  {
+    "text": "yang",
+    "start": 31.28,
+    "end": 31.75,
+    "id": "w64"
+  },
+  {
+    "text": "diberi",
+    "start": 31.75,
+    "end": 32,
+    "id": "w65"
+  }
+]

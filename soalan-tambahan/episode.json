@@ -1,0 +1,992 @@
+{
+ "id": "soalan-tambahan-mybrain",
+ "title": "Soalan Tambahan Parit: Program MyBrain (jawapan Menteri Pendidikan Tinggi)",
+ "source": "assets/source/soalan.mp4",
+ "crop": [
+  516,
+  688,
+  409,
+  0
+ ],
+ "face": [
+  540,
+  488
+ ],
+ "gain_db": 0,
+ "speech_volume": 1,
+ "grade": null,
+ "location": "Dewan Rakyat  |  Parlimen Malaysia",
+ "location_lt": "Soalan tambahan  |  Dewan Rakyat",
+ "mp": {
+  "name": "Hj. Muhammad Ismi bin Mat Taib",
+  "name_lines": [
+   "Hj. Muhammad Ismi",
+   "bin Mat Taib"
+  ],
+  "seat": "Ahli Parlimen Parit, Perak"
+ },
+ "transcripts": [
+  {
+   "file": "assets/source/yb.json",
+   "offset": 258
+  },
+  {
+   "file": "assets/source/menteri.json",
+   "offset": 332
+  }
+ ],
+ "keywords": [
+  "500",
+  "syarat",
+  "longgarkan",
+  "kursus",
+  "penyelidikan",
+  "gig",
+  "swasta",
+  "bilangan",
+  "2027",
+  "19.1",
+  "bilion",
+  "rigid",
+  "kelonggaran",
+  "bukakan",
+  "kuota",
+  "427",
+  "471",
+  "94%",
+  "peruntukan",
+  "naikkan",
+  "IPTS"
+ ],
+ "segments": [
+  {
+   "id": "a",
+   "role": "hook",
+   "src": [
+    324.5,
+    333.22
+   ],
+   "energy": "high",
+   "crop": [
+    516,
+    688,
+    409,
+    0
+   ],
+   "face": [
+    540,
+    488
+   ],
+   "camera": [
+    {
+     "at": 324.5,
+     "scale": 1.36,
+     "fy": 760,
+     "to": 1.41
+    },
+    {
+     "at": 330.22,
+     "scale": 1.55,
+     "fy": 740,
+     "to": 1.6
+    }
+   ],
+   "sfx": [
+    {
+     "file": "impact-bass-1",
+     "at": 330.22,
+     "volume": 0.2
+    }
+   ],
+   "cards": [
+    {
+     "start": 324.5,
+     "end": 329.95,
+     "kicker": "Soalan tambahan  |  Dewan Rakyat",
+     "rows": [
+      {
+       "kind": "big",
+       "size": 96,
+       "lines": [
+        [
+         {
+          "t": "Program MyBrain"
+         }
+        ],
+        [
+         {
+          "t": "naikkan bilangan",
+          "c": "yel"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": 329.95,
+     "end": 333.22,
+     "kicker": "Gesaan YB Parit",
+     "rows": [
+      {
+       "kind": "num",
+       "num": "500",
+       "at": 330.22,
+       "size": 170,
+       "c": "yel",
+       "lead": {
+        "t": "Daripada",
+        "at": 329.97
+       },
+       "side": [
+        {
+         "t": "kepada jumlah",
+         "at": 331.41
+        },
+        {
+         "t": "yang lebih lagi",
+         "at": 332.01
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "text": "Jadi saya rasa wajar untuk kita naikkan bilangan ini daripada 500 kepada jumlah yang lebih lagi"
+  },
+  {
+   "id": "b1",
+   "role": "issue",
+   "src": [
+    258.77,
+    272.42
+   ],
+   "crop": [
+    516,
+    688,
+    409,
+    0
+   ],
+   "face": [
+    540,
+    488
+   ],
+   "freeze_at": 273.0,
+   "camera": [
+    {
+     "at": 258.77,
+     "scale": 1.36,
+     "fy": 760,
+     "to": 1.48
+    }
+   ],
+   "cards": [
+    {
+     "type": "lowerthird",
+     "start": 258.95,
+     "end": 264.0
+    },
+    {
+     "start": 264.1,
+     "end": 272.4,
+     "kicker": "Soalan tambahan",
+     "rows": [
+      {
+       "kind": "big",
+       "size": 100,
+       "lines": [
+        [
+         {
+          "t": "Soalan saya",
+          "at": 265.74
+         }
+        ],
+        [
+         {
+          "t": "ada",
+          "at": 266.49
+         },
+         {
+          "t": "dua",
+          "at": 266.74,
+          "c": "yel"
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "text": "Terima kasih Tuan Yang|di-Pertua, terima kasih kekanda Yang Berhormat Menteri atas jawapan yang diberikan soalan saya ada dua yang pertamanya berkaitan dengan syarat adakah kementerian bersedia"
+  },
+  {
+   "id": "b2",
+   "role": "issue",
+   "src": [
+    272.42,
+    333.66
+   ],
+   "continue": true,
+   "crop": [
+    516,
+    688,
+    409,
+    0
+   ],
+   "face": [
+    540,
+    488
+   ],
+   "camera": [
+    {
+     "at": 272.42,
+     "scale": 1.36,
+     "fy": 760,
+     "to": 1.41
+    },
+    {
+     "at": 285.4,
+     "scale": 1.5,
+     "fy": 740,
+     "to": 1.54
+    },
+    {
+     "at": 297.12,
+     "scale": 1.36,
+     "fy": 760,
+     "to": 1.41
+    },
+    {
+     "at": 305.18,
+     "scale": 1.5,
+     "fy": 740,
+     "to": 1.54
+    },
+    {
+     "at": 317.21,
+     "scale": 1.36,
+     "fy": 760,
+     "to": 1.41
+    },
+    {
+     "at": 324.58,
+     "scale": 1.58,
+     "fy": 740,
+     "to": 1.63
+    }
+   ],
+   "cards": [
+    {
+     "start": 272.5,
+     "end": 285.3,
+     "kicker": "Soalan 1  ·  syarat",
+     "rows": [
+      {
+       "kind": "big",
+       "size": 100,
+       "lines": [
+        [
+         {
+          "t": "Longgarkan",
+          "at": 272.72
+         },
+         {
+          "t": "syarat",
+          "at": 273.44,
+          "c": "yel"
+         }
+        ]
+       ]
+      },
+      {
+       "kind": "small",
+       "size": 34,
+       "words": [
+        {
+         "t": "Kini:",
+         "at": 275.02,
+         "c": "gold"
+        },
+        {
+         "t": "mod penyelidikan",
+         "at": 277.61
+        }
+       ]
+      },
+      {
+       "kind": "small",
+       "size": 34,
+       "words": [
+        {
+         "t": "orang awam ·",
+         "at": 281.66
+        },
+        {
+         "t": "pensyarah IPTS",
+         "at": 282.76
+        }
+       ]
+      }
+     ],
+     "pill": "Petikan ucapan"
+    },
+    {
+     "start": 285.4,
+     "end": 297.0,
+     "kicker": "Cadangan YB Parit",
+     "rows": [
+      {
+       "kind": "big",
+       "size": 96,
+       "lines": [
+        [
+         {
+          "t": "Mod kursus",
+          "at": 290.23,
+          "c": "yel"
+         }
+        ],
+        [
+         {
+          "t": "& penyelidikan",
+          "at": 291.53
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": 297.1,
+     "end": 305.1,
+     "kicker": "Buka kepada pihak lain",
+     "rows": [
+      {
+       "kind": "big",
+       "size": 84,
+       "lines": [
+        [
+         {
+          "t": "Anak muda",
+          "at": 297.97
+         },
+         {
+          "t": "ekonomi gig",
+          "at": 300.76,
+          "c": "yel"
+         }
+        ]
+       ]
+      },
+      {
+       "kind": "small",
+       "size": 34,
+       "words": [
+        {
+         "t": "& pekerja sektor swasta",
+         "at": 302.12
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "start": 305.2,
+     "end": 317.15,
+     "kicker": "Soalan 2  ·  bilangan",
+     "rows": [
+      {
+       "kind": "small",
+       "size": 34,
+       "words": [
+        {
+         "t": "“Inisiatif yang sangat baik”",
+         "at": 309.16
+        }
+       ],
+       "italic": true
+      },
+      {
+       "kind": "big",
+       "size": 100,
+       "lines": [
+        [
+         {
+          "t": "Tambah",
+          "at": 313.44
+         },
+         {
+          "t": "bilangan",
+          "at": 313.88,
+          "c": "yel"
+         }
+        ]
+       ]
+      },
+      {
+       "kind": "small",
+       "size": 34,
+       "words": [
+        {
+         "t": "tidak terhad kepada",
+         "at": 314.52
+        },
+        {
+         "t": "500",
+         "at": 315.73,
+         "c": "yel"
+        },
+        {
+         "t": "sahaja",
+         "at": 316.38
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "start": 317.25,
+     "end": 324.45,
+     "kicker": "Belanjawan 2027",
+     "rows": [
+      {
+       "kind": "small",
+       "size": 34,
+       "words": [
+        {
+         "t": "Sudah dimasukkan dalam",
+         "at": 318.32
+        },
+        {
+         "t": "belanjawan 2027?",
+         "at": 319.46,
+         "c": "yel"
+        }
+       ]
+      },
+      {
+       "kind": "stats",
+       "items": [
+        {
+         "num": "19.1 bilion",
+         "at": 323.02,
+         "unit": "peruntukan KPT (disebut YB)",
+         "unit_at": 321.5
+        }
+       ]
+      }
+     ],
+     "pill": "Petikan ucapan"
+    },
+    {
+     "start": 324.55,
+     "end": 333.62,
+     "kicker": "Gesaan YB Parit",
+     "rows": [
+      {
+       "kind": "small",
+       "size": 34,
+       "words": [
+        {
+         "t": "Wajar naikkan bilangan",
+         "at": 326.84
+        }
+       ]
+      },
+      {
+       "kind": "num",
+       "num": "500",
+       "at": 330.22,
+       "size": 160,
+       "lead": {
+        "t": "Daripada",
+        "at": 329.77
+       },
+       "side": [
+        {
+         "t": "kepada jumlah",
+         "at": 331.41
+        },
+        {
+         "t": "yang lebih lagi",
+         "at": 332.01
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "text": "untuk melonggarkan syarat sebagaimana sekarang ini syarat yang ditentukan dibuat mod penyelidikan dan terhad kepada orang awam atau pensyarah di IPTS jadi adakah pihak kementerian bersedia untuk melonggarkan syarat kepada mod kursus dan penyelidikan, sekarang ini penyelidikan sahaja, begitu juga dibuka pula kepada pihak-pihak lain termasuklah anak-anak muda yang terlibat dalam, yang bergiat dalam ekonomi gig ataupun pekerja-pekerja sektor swasta yang lain yang keduanya berkaitan dengan bilangan tadi, oleh kerana inisiatif ini adalah inisiatif yang sangat baik adakah pihak kementerian bercadang untuk menambah bilangan ini tidak terhad kepada 500 sahaja dan adakah dia sudah dimasukkan dalam belanjawan 2027 di mana KPT memperoleh 19.1 bilion jadi saya rasa wajar untuk kita naikkan bilangan ini daripada 500 kepada jumlah yang lebih lagi terima kasih"
+  },
+  {
+   "id": "c1",
+   "role": "answer",
+   "src": [
+    334.95,
+    345.0
+   ],
+   "crop": [
+    516,
+    688,
+    422,
+    0
+   ],
+   "face": [
+    540,
+    209
+   ],
+   "freeze_at": 346.0,
+   "camera": [
+    {
+     "at": 334.95,
+     "scale": 1.06,
+     "fy": 760,
+     "to": 1.16
+    }
+   ],
+   "cards": [
+    {
+     "type": "lowerthird",
+     "start": 335.1,
+     "end": 344.9,
+     "name": "Dr. Zambry bin Abd Kadir",
+     "seat": "Menteri Pendidikan Tinggi",
+     "loc": "Jawapan menteri  |  Dewan Rakyat"
+    }
+   ],
+   "text": "Terima kasih atas soalan yang pertama ia melibatkan tentang mod apa yang kita nak rangkumkan tapi"
+  },
+  {
+   "id": "c2",
+   "role": "answer",
+   "src": [
+    345.0,
+    490.25
+   ],
+   "continue": true,
+   "crop": [
+    516,
+    688,
+    422,
+    0
+   ],
+   "face": [
+    540,
+    209
+   ],
+   "camera": [
+    {
+     "at": 345.0,
+     "scale": 1.06,
+     "fy": 760,
+     "to": 1.11
+    },
+    {
+     "at": 359.3,
+     "scale": 1.2,
+     "fy": 740,
+     "to": 1.24
+    },
+    {
+     "at": 371.72,
+     "scale": 1.06,
+     "fy": 760,
+     "to": 1.11
+    },
+    {
+     "at": 384.62,
+     "scale": 1.2,
+     "fy": 740,
+     "to": 1.24
+    },
+    {
+     "at": 397.54,
+     "scale": 1.06,
+     "fy": 760,
+     "to": 1.11
+    },
+    {
+     "at": 410.58,
+     "scale": 1.2,
+     "fy": 740,
+     "to": 1.24
+    },
+    {
+     "at": 416.18,
+     "scale": 1.06,
+     "fy": 760,
+     "to": 1.11
+    },
+    {
+     "at": 427.74,
+     "scale": 1.2,
+     "fy": 740,
+     "to": 1.24
+    },
+    {
+     "at": 440.8,
+     "scale": 1.06,
+     "fy": 760,
+     "to": 1.11
+    },
+    {
+     "at": 453.6,
+     "scale": 1.2,
+     "fy": 740,
+     "to": 1.24
+    },
+    {
+     "at": 465.36,
+     "scale": 1.3,
+     "fy": 740,
+     "to": 1.35
+    },
+    {
+     "at": 478.46,
+     "scale": 1.06,
+     "fy": 760,
+     "to": 1.11
+    }
+   ],
+   "cards": [
+    {
+     "start": 345.1,
+     "end": 359.2,
+     "kicker": "Jawapan  ·  soalan 1",
+     "rows": [
+      {
+       "kind": "big",
+       "size": 100,
+       "lines": [
+        [
+         {
+          "t": "Tidak terlalu",
+          "at": 347.76
+         }
+        ],
+        [
+         {
+          "t": "rigid",
+          "at": 348.68,
+          "c": "yel"
+         }
+        ]
+       ]
+      },
+      {
+       "kind": "small",
+       "size": 34,
+       "words": [
+        {
+         "t": "Sains:",
+         "at": 355.06,
+         "c": "gold"
+        },
+        {
+         "t": "perlu mod penyelidikan",
+         "at": 357.76
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "start": 359.3,
+     "end": 371.6,
+     "kicker": "Sains sosial",
+     "rows": [
+      {
+       "kind": "big",
+       "size": 100,
+       "lines": [
+        [
+         {
+          "t": "Kelonggaran",
+          "at": 365.88,
+          "c": "yel"
+         }
+        ]
+       ]
+      },
+      {
+       "kind": "small",
+       "size": 34,
+       "words": [
+        {
+         "t": "Mod penyelidikan",
+         "at": 367.1
+        },
+        {
+         "t": "+ mod kursus",
+         "at": 370.54
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "start": 371.75,
+     "end": 384.5,
+     "kicker": "Masters & PhD",
+     "rows": [
+      {
+       "kind": "big",
+       "size": 100,
+       "lines": [
+        [
+         {
+          "t": "Penyelidikan",
+          "at": 381.14
+         }
+        ],
+        [
+         {
+          "t": "kena ada",
+          "at": 383.56,
+          "c": "gold"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": 384.6,
+     "end": 397.4,
+     "kicker": "Jawapan  ·  soalan 1",
+     "rows": [
+      {
+       "kind": "small",
+       "size": 34,
+       "words": [
+        {
+         "t": "Tidak sama dengan",
+         "at": 385.12
+        },
+        {
+         "t": "penyelidikan sains",
+         "at": 386.32
+        }
+       ]
+      },
+      {
+       "kind": "big",
+       "size": 100,
+       "lines": [
+        [
+         {
+          "t": "Kita",
+          "at": 389.72
+         },
+         {
+          "t": "bukakan",
+          "at": 390.2,
+          "c": "yel"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": 397.5,
+     "end": 416.05,
+     "kicker": "Orang awam termasuk",
+     "rows": [
+      {
+       "kind": "big",
+       "size": 92,
+       "lines": [
+        [
+         {
+          "t": "Tidak bekerja",
+          "at": 406.32
+         }
+        ],
+        [
+         {
+          "t": "& pekerja gig",
+          "at": 409.5,
+          "c": "yel"
+         }
+        ]
+       ]
+      },
+      {
+       "kind": "small",
+       "size": 34,
+       "words": [
+        {
+         "t": "Tidak berpendapatan tetap",
+         "at": 414.78
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "start": 416.15,
+     "end": 427.65,
+     "kicker": "Jawapan  ·  soalan 2",
+     "rows": [
+      {
+       "kind": "num",
+       "num": "500",
+       "at": 421.89,
+       "size": 170,
+       "c": "yel",
+       "lead": {
+        "t": "Kuota",
+        "at": 421.4
+       },
+       "side": [
+        {
+         "t": "untuk peringkat ini",
+         "at": 423.05
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "start": 427.75,
+     "end": 447.4,
+     "kicker": "Sejarah program",
+     "rows": [
+      {
+       "kind": "big",
+       "size": 100,
+       "lines": [
+        [
+         {
+          "t": "Program 2.0",
+          "at": 433.72
+         }
+        ]
+       ]
+      },
+      {
+       "kind": "small",
+       "size": 34,
+       "words": [
+        {
+         "t": "Mula 2011 ·",
+         "at": 435.94
+        },
+        {
+         "t": "diberhentikan ·",
+         "at": 444.14
+        },
+        {
+         "t": "semula 2024",
+         "at": 446.46,
+         "c": "yel"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "start": 447.5,
+     "end": 465.25,
+     "kicker": "Pelaksanaan",
+     "rows": [
+      {
+       "kind": "stats",
+       "items": [
+        {
+         "num": "500",
+         "at": 453.13,
+         "unit": "kuota",
+         "unit_at": 453.6
+        },
+        {
+         "num": "427",
+         "at": 464.28,
+         "unit": "tahun 2024",
+         "unit_at": 462.45
+        }
+       ]
+      }
+     ],
+     "pill": "Petikan jawapan"
+    },
+    {
+     "start": 465.35,
+     "end": 478.35,
+     "kicker": "Pencapaian",
+     "rows": [
+      {
+       "kind": "stats",
+       "items": [
+        {
+         "num": "471",
+         "at": 467.12,
+         "unit": "tahun 2025",
+         "unit_at": 466.05
+        },
+        {
+         "num": "94%",
+         "at": 477.5,
+         "unit": "disebut menteri",
+         "unit_at": 477.6
+        }
+       ]
+      }
+     ],
+     "pill": "Petikan jawapan"
+    },
+    {
+     "start": 478.45,
+     "end": 490.2,
+     "kicker": "Masa depan",
+     "rows": [
+      {
+       "kind": "big",
+       "size": 92,
+       "lines": [
+        [
+         {
+          "t": "Bukakan lagi",
+          "at": 485.31
+         },
+         {
+          "t": "ruang",
+          "at": 486.2,
+          "c": "yel"
+         }
+        ]
+       ]
+      },
+      {
+       "kind": "small",
+       "size": 34,
+       "words": [
+        {
+         "t": "Sekiranya ada",
+         "at": 486.75
+        },
+        {
+         "t": "peruntukan",
+         "at": 487.66,
+         "c": "yel"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "text": "pada dasarnya kita sebenarnya tidaklah terlalu rigid dari segi kaedah mod yang mereka lanjutkan pelajaran, sebagai contoh kalau dalam bidang sains khususnya sudah tentu mereka memerlukan mod penyelidikan itu tidak dapat tidak, tapi dalam bidang yang kaitan dengan sains sosial, biasanya kita beri kelonggaran itu, iaitu mod penyelidikan dan juga bersama dengan mod kursus jadi kalau ada kombinasinya sebab kalau dalam bidang sains sosial pun seperti yang kita ketahui, yang berhormat lanjutkan pelajaran di peringkat Masters dan PhD tentunya penyelidikan itu pun kena ada, tapi tidaklah sama dengan penyelidikan di dalam bidang sains dan ini kita bukakan maksudnya tidak ada masalah untuk kita kena pasti modnya tapi bidang itu adalah sangat penting untuk mereka yang keduanya tentang kaitan dengan orang awam, yang kita takrifkan sebagai orang awam, itu termasuklah bagi mereka yang tidak bekerja, kalau mereka bekerja dalam bidang gig dan sebagainya mereka boleh mod sebenarnya sebab mereka kita kategorikan sebagai yang tidak berpendapatan tetap bagi soalan yang ketiga yang itu menyebut tentang dari segi sasaran kita kuota 500 untuk peringkat ini kita tetapkan 500 seperti yang saya jawab dalam peringkat awal tadi setiap tahun, bila kita mulakan pada tahun 2024 sebenarnya program ini adalah 2.0 yang pada tahun 2011, mungkin Timbalan Menteri Pendidikan sini ada di sini pernah dibuat, tetapi diberhentikan, sehinggalah pada tahun 2024 saya mohon supaya disemak semula berikan ruang dan kita mulakan dengan 500 tapi dalam 500 itu pun kita lihat hanya sekitar pada tahun … untuk tahun 2024 kita hanya dapat 427 manakala 2025 471 tahun ini kita harap akan lebih, maknanya dia mencapai lebih daripada 80% ada 94% jadi untuk peringkat ini kita tetapkan pada bilangan itu tapi berkemungkinan di masa akan datang, kita akan bukakan lagi ruang itu sekiranya ada peruntukan terima kasih"
+  }
+ ],
+ "end": {
+  "duration": 6.5,
+  "box_title": "Ringkasan jawapan Menteri Pendidikan Tinggi",
+  "bullets": [
+   "Kuota <b>500</b> untuk peringkat ini: <b>427</b> (2024), <b>471</b> (2025)",
+   "Mod penyelidikan + kursus diberi <b>kelonggaran</b> bagi sains sosial",
+   "Ruang dibuka lagi <b>sekiranya ada peruntukan</b>"
+  ],
+  "credit": "Petikan ucapan & jawapan asal  ·  Dewan Rakyat"
+ }
+}

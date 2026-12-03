@@ -1,0 +1,115 @@
+<template>
+  <style>
+    @font-face { font-family: "Anton"; src: url("assets/fonts/anton-latin-400-normal.woff2") format("woff2"); font-weight: 400; }
+    #root { position: absolute; inset: 0; background: transparent; font-family: "Montserrat", sans-serif; color: #fff; }
+    .blk { position: absolute; left: 72px; top: 196px; width: 936px; height: 300px; }
+    .kicker { font-weight: 700; font-size: 28px; letter-spacing: 0.14em; color: #d6ac52; text-transform: uppercase;
+      display: flex; align-items: center; gap: 16px; white-space: nowrap; }
+    .kicker i { display: block; width: 64px; height: 4px; background: #d6ac52; transform-origin: 0 50%; }
+    .pill { margin-left: auto; font-weight: 600; font-size: 28px; letter-spacing: 0.04em; color: #fff;
+      border: 2px solid rgba(214, 172, 82, 0.8); border-radius: 6px; padding: 2px 10px; }
+    .big { margin-top: 12px; font-family: "Anton", sans-serif; line-height: 1; text-transform: uppercase;
+      text-shadow: 0 6px 28px rgba(0, 0, 0, 0.6); }
+    .line { display: block; overflow: hidden; padding-top: 4px; white-space: nowrap; }
+    .w { display: inline-block; }
+    .small { margin-top: 14px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.01em; white-space: nowrap; }
+    .small.italic { font-style: italic; text-transform: none; font-weight: 700; }
+    .dim { opacity: 0.25; }
+    .stats { margin-top: 14px; display: flex; gap: 56px; align-items: flex-end; }
+    .num { font-family: "Anton", sans-serif; line-height: 0.95;
+      text-shadow: 0 0 34px rgba(214, 172, 82, 0.4), 0 6px 24px rgba(0, 0, 0, 0.6); }
+    .unit { margin-top: 4px; font-weight: 800; font-size: 30px; letter-spacing: 0.06em; text-transform: uppercase; }
+    .numrow { margin-top: 6px; display: flex; align-items: flex-end; gap: 24px; }
+    .numside { padding-bottom: 16px; font-weight: 800; font-size: 34px; line-height: 1.2; text-transform: uppercase; }
+    .lead { font-family: "Anton", sans-serif; font-size: 64px; line-height: 1.2; text-transform: uppercase; }
+    .list { position: relative; margin-top: 12px; }
+    .row { width: 936px; height: 44px; margin-bottom: 6px; display: flex; align-items: center;
+      background: rgba(8, 26, 50, 0.72); border-left: 4px solid #d6ac52; }
+    .row .n { width: 64px; text-align: center; font-family: "Anton", sans-serif; font-size: 32px; color: #d6ac52; }
+    .row .t { font-weight: 800; font-size: 30px; text-transform: uppercase; white-space: nowrap; }
+    .chip { margin-top: 16px; display: inline-block; font-weight: 800; font-size: 30px; text-transform: uppercase;
+      color: #081a32; background: #ffd447; border-radius: 6px; padding: 6px 14px; white-space: nowrap; }
+    .foot { margin-top: 16px; font-weight: 700; font-size: 30px; color: #e8e8e8; white-space: nowrap; }
+    .foot b { color: #ffd447; font-weight: 800; }
+    .lt-bar { position: absolute; left: 0; top: 0; width: 8px; height: 196px; background: #d6ac52; transform-origin: 50% 0; }
+    .lt-text { position: absolute; left: 34px; top: 0; width: 900px; }
+    .lt-name { font-family: "Anton", sans-serif; font-size: 66px; line-height: 1.12; text-transform: uppercase; }
+    .lt-seat { font-weight: 600; font-size: 36px; color: #e8e8e8; }
+  </style>
+  <div id="root" data-composition-id="scene-b2" data-width="1080" data-height="1920" data-composition-variables='[{"id": "mp-name", "type": "string", "label": "Nama Ahli Parlimen", "default": "Hj. Muhammad Ismi bin Mat Taib"}, {"id": "mp-seat", "type": "string", "label": "Jawatan / kawasan", "default": "Ahli Parlimen Parit, Perak"}]'>
+    <div id="b2-card1" class="blk clip" data-start="0.08" data-duration="12.8" data-track-index="0">
+      <div class="kicker"><i id="b2-rule2"></i><span>Soalan 1 &nbsp;· &nbsp;syarat</span><span class="pill">Petikan ucapan</span></div>
+      <div class="big" style="font-size:100px"><span class="line" data-layout-allow-overflow><span id="b2-w3" class="w">Longgarkan</span> <span id="b2-w4" class="w yel" style="color:#FFD447">syarat</span></span></div><div class="small" style="font-size:34px"><span id="b2-w5" class="w gold dim" style="color:#D6AC52">Kini:</span> <span id="b2-w6" class="w dim">mod penyelidikan</span></div><div class="small" style="font-size:34px"><span id="b2-w7" class="w dim">orang awam ·</span> <span id="b2-w8" class="w dim">pensyarah IPTS</span></div>
+    </div>
+    <div id="b2-card9" class="blk clip" data-start="12.98" data-duration="11.6" data-track-index="1">
+      <div class="kicker"><i id="b2-rule10"></i><span>Cadangan YB Parit</span></div>
+      <div class="big" style="font-size:96px"><span class="line" data-layout-allow-overflow><span id="b2-w11" class="w yel" style="color:#FFD447">Mod kursus</span></span><span class="line" data-layout-allow-overflow><span id="b2-w12" class="w">&amp; penyelidikan</span></span></div>
+    </div>
+    <div id="b2-card13" class="blk clip" data-start="24.68" data-duration="8.0" data-track-index="2">
+      <div class="kicker"><i id="b2-rule14"></i><span>Buka kepada pihak lain</span></div>
+      <div class="big" style="font-size:84px"><span class="line" data-layout-allow-overflow><span id="b2-w15" class="w">Anak muda</span> <span id="b2-w16" class="w yel" style="color:#FFD447">ekonomi gig</span></span></div><div class="small" style="font-size:34px"><span id="b2-w17" class="w dim">&amp; pekerja sektor swasta</span></div>
+    </div>
+    <div id="b2-card18" class="blk clip" data-start="32.78" data-duration="11.95" data-track-index="0">
+      <div class="kicker"><i id="b2-rule19"></i><span>Soalan 2 &nbsp;· &nbsp;bilangan</span></div>
+      <div class="small italic" style="font-size:34px"><span id="b2-w20" class="w dim">“Inisiatif yang sangat baik”</span></div><div class="big" style="font-size:100px"><span class="line" data-layout-allow-overflow><span id="b2-w21" class="w">Tambah</span> <span id="b2-w22" class="w yel" style="color:#FFD447">bilangan</span></span></div><div class="small" style="font-size:34px"><span id="b2-w23" class="w dim">tidak terhad kepada</span> <span id="b2-w24" class="w yel dim" style="color:#FFD447">500</span> <span id="b2-w25" class="w dim">sahaja</span></div>
+    </div>
+    <div id="b2-card26" class="blk clip" data-start="44.83" data-duration="7.2" data-track-index="1">
+      <div class="kicker"><i id="b2-rule27"></i><span>Belanjawan 2027</span><span class="pill">Petikan ucapan</span></div>
+      <div class="small" style="font-size:34px"><span id="b2-w28" class="w dim">Sudah dimasukkan dalam</span> <span id="b2-w29" class="w yel dim" style="color:#FFD447">belanjawan 2027?</span></div><div class="stats"><div><div id="b2-n30" class="num" style="font-size:118px;color:#D6AC52">19.1 bilion</div><div id="b2-u31" class="unit">peruntukan KPT (disebut YB)</div></div></div>
+    </div>
+    <div id="b2-card32" class="blk clip" data-start="52.13" data-duration="9.07" data-track-index="2">
+      <div class="kicker"><i id="b2-rule33"></i><span>Gesaan YB Parit</span></div>
+      <div class="small" style="font-size:34px"><span id="b2-w34" class="w dim">Wajar naikkan bilangan</span></div><div class="numrow"><span id="b2-l36" class="lead">Daripada</span><div id="b2-n35" class="num" style="font-size:160px;color:#D6AC52">500</div><div class="numside"><span id="b2-w37" class="w dim">kepada jumlah</span> <span id="b2-w38" class="w dim">yang lebih lagi</span></div></div>
+    </div>
+  </div>
+  <script>
+    // Generated by Video MP (vmp.py build) from episode.json — local time = source time − 272.42
+    const tl = gsap.timeline({ paused: true });
+    const reveal = (sel, t) => tl.fromTo(sel, { yPercent: 105 }, { yPercent: 0, duration: 0.45, ease: "power4.out" }, t);
+    const kick = (sel, t) => tl.fromTo(sel, { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: "expo.out" }, t);
+    const light = (sel, t) => tl.to(sel, { opacity: 1, duration: 0.1, ease: "none" }, t);
+    const blurIn = (sel, t) => tl.fromTo(sel, { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power4.out" }, t);
+    const pop = (sel, t) => tl.fromTo(sel, { opacity: 0, scale: 1.3, filter: "blur(10px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", transformOrigin: "0% 100%" }, t);
+    const chip = (sel, t) => tl.fromTo(sel, { opacity: 0, scale: 0.85 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.6)", transformOrigin: "0% 50%" }, t);
+    const out = (sel, t) => tl.to(sel, { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power2.in" }, t);
+    kick("#b2-rule2", 0.08);
+    reveal("#b2-w3", 0.3);
+    reveal("#b2-w4", 1.02);
+    light("#b2-w5", 2.6);
+    light("#b2-w6", 5.19);
+    light("#b2-w7", 9.24);
+    light("#b2-w8", 10.34);
+    out("#b2-card1", 12.63);
+    kick("#b2-rule10", 12.98);
+    reveal("#b2-w11", 17.81);
+    reveal("#b2-w12", 19.11);
+    out("#b2-card9", 24.33);
+    kick("#b2-rule14", 24.68);
+    reveal("#b2-w15", 25.55);
+    reveal("#b2-w16", 28.34);
+    light("#b2-w17", 29.7);
+    out("#b2-card13", 32.43);
+    kick("#b2-rule19", 32.78);
+    light("#b2-w20", 36.74);
+    reveal("#b2-w21", 41.02);
+    reveal("#b2-w22", 41.46);
+    light("#b2-w23", 42.1);
+    light("#b2-w24", 43.31);
+    light("#b2-w25", 43.96);
+    out("#b2-card18", 44.48);
+    kick("#b2-rule27", 44.83);
+    light("#b2-w28", 45.9);
+    light("#b2-w29", 47.04);
+    pop("#b2-n30", 50.6);
+    blurIn("#b2-u31", 49.08);
+    out("#b2-card26", 51.78);
+    kick("#b2-rule33", 52.13);
+    light("#b2-w34", 54.42);
+    pop("#b2-n35", 57.8);
+    blurIn("#b2-l36", 57.35);
+    light("#b2-w37", 58.99);
+    light("#b2-w38", 59.59);
+    out("#b2-card32", 60.95);
+    window.__timelines["scene-b2"] = tl;
+  </script>
+</template>

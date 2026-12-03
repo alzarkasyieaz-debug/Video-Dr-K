@@ -83,20 +83,35 @@ def cmd_init(project):
 # ── segments ────────────────────────────────────────────────────────────────────
 def cmd_segments(project):
     ep = load(project)
-    cw, ch, cx, cy = ep["crop"]
-    if abs(cw / ch - 0.75) > 0.01:
-        sys.exit(f"crop must be 3:4 (w/h = 0.75), got {cw}x{ch}")
     gain = ep.get("gain_db", 0)
-    for s in ep["segments"]:
+    src = os.path.join(project, ep["source"])
+    segs = ep["segments"]
+    for i, s in enumerate(segs):
+        cw, ch, cx, cy = s.get("crop", ep["crop"])
+        if abs(cw / ch - 0.75) > 0.01:
+            sys.exit(f"segment {s['id']}: crop must be 3:4 (w/h = 0.75), got {cw}x{ch}")
         a, d = s["src"][0], s["dur"]
         out = os.path.join(project, "assets", f"seg-{s['id']}.mp4")
-        run(["ffmpeg", "-v", "error", "-y", "-ss", f"{a:.3f}", "-i", os.path.join(project, ep["source"]), "-t", f"{d:.3f}",
-             "-vf", f"crop={cw}:{ch}:{cx}:{cy}", "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-g", "30",
-             "-pix_fmt", "yuv420p", "-af",
-             f"volume={gain}dB,afade=t=in:d=0.04,afade=t=out:st={max(0, d - 0.06):.3f}:d=0.06",
-             "-ar", "48000", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out])
-        print(f"seg-{s['id']}.mp4  {d:.2f}s")
-    last = ep["segments"][-1]["id"]
+        # no fade on a seam whose audio carries straight on ("continue": true on the next segment)
+        fades = [f"volume={gain}dB"]
+        if not s.get("continue"):
+            fades.append("afade=t=in:d=0.04")
+        if not (i + 1 < len(segs) and segs[i + 1].get("continue")):
+            fades.append(f"afade=t=out:st={max(0, d - 0.06):.3f}:d=0.06")
+        enc = ["-c:v", "libx264", "-preset", "medium", "-crf", "18", "-g", "30", "-pix_fmt", "yuv420p", "-r", "30",
+               "-af", ",".join(fades), "-ar", "48000", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart"]
+        if "freeze_at" in s:
+            # picture: one held frame of the speaker (covers broadcast crest cards / split screens); sound: the real range
+            still = os.path.join(project, "assets", f"freeze-{s['id']}.png")
+            run(["ffmpeg", "-v", "error", "-y", "-ss", f"{s['freeze_at']:.3f}", "-i", src, "-frames:v", "1",
+                 "-vf", f"crop={cw}:{ch}:{cx}:{cy}", still])
+            run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-framerate", "30", "-i", still, "-ss", f"{a:.3f}", "-i", src,
+                 "-t", f"{d:.3f}", "-map", "0:v", "-map", "1:a"] + enc + [out])
+        else:
+            run(["ffmpeg", "-v", "error", "-y", "-ss", f"{a:.3f}", "-i", src, "-t", f"{d:.3f}",
+                 "-vf", f"crop={cw}:{ch}:{cx}:{cy}"] + enc + [out])
+        print(f"seg-{s['id']}.mp4  {d:.2f}s" + ("  (held frame)" if "freeze_at" in s else ""))
+    last = segs[-1]["id"]
     run(["ffmpeg", "-v", "error", "-y", "-sseof", "-0.1", "-i", os.path.join(project, "assets", f"seg-{last}.mp4"),
          "-frames:v", "1", "-q:v", "2", os.path.join(project, "assets", "speech-last.jpg")])
     print("speech-last.jpg")
@@ -253,14 +268,17 @@ class Scene:
         start = max(start, 0.0)
         dur = round(end - start, 3)
         if c.get("type") == "lowerthird":
-            mp = self.ep["mp"]
+            mp = {"name": c.get("name", self.ep["mp"]["name"]), "seat": c.get("seat", self.ep["mp"]["seat"])}
+            lt_loc = c.get("loc", self.ep["location_lt"])
+            var = "" if "name" in c else ' data-var-text="mp-name"'
+            var2 = "" if "seat" in c else ' data-var-text="mp-seat"'
             bar, l1, l2, l3 = self.uid("bar"), self.uid("loc"), self.uid("name"), self.uid("seat")
             self.html.append(
                 f'    <div id="{cid}" class="blk clip" data-start="{start}" data-duration="{dur}" data-track-index="{track}">\n'
                 f'      <div id="{bar}" class="lt-bar"></div>\n      <div class="lt-text">\n'
-                f'        <div class="line" data-layout-allow-overflow><span id="{l1}" class="w kicker">{esc(self.ep["location_lt"])}</span></div>\n'
-                f'        <div class="line" data-layout-allow-overflow><span id="{l2}" class="w lt-name" data-var-text="mp-name">{esc(mp["name"])}</span></div>\n'
-                f'        <div class="line" data-layout-allow-overflow><span id="{l3}" class="w lt-seat" data-var-text="mp-seat">{esc(mp["seat"])}</span></div>\n'
+                f'        <div class="line" data-layout-allow-overflow><span id="{l1}" class="w kicker">{esc(lt_loc)}</span></div>\n'
+                f'        <div class="line" data-layout-allow-overflow><span id="{l2}" class="w lt-name"{var}>{esc(mp["name"])}</span></div>\n'
+                f'        <div class="line" data-layout-allow-overflow><span id="{l3}" class="w lt-seat"{var2}>{esc(mp["seat"])}</span></div>\n'
                 f"      </div>\n    </div>")
             self.js.append(f'    tl.fromTo("#{bar}", {{ scaleY: 0 }}, {{ scaleY: 1, duration: 0.5, ease: "expo.out" }}, {start});')
             self.js.append(f'    tl.fromTo(["#{l1}", "#{l2}", "#{l3}"], {{ yPercent: 110 }}, {{ yPercent: 0, duration: 0.6, stagger: 0.12, ease: "power4.out" }}, {round(start + 0.1, 3)});')
@@ -491,15 +509,17 @@ def captions(ep, project):
 def root_html(ep):
     fx, fy = ep["face"]
     vol = ep.get("speech_volume", 1)
-    grade = html.escape(json.dumps(ep.get("grade", {"preset": "skin-soft", "intensity": 0.55,
+    grade_cfg = ep.get("grade", "default")
+    grade = html.escape(json.dumps(grade_cfg if grade_cfg != "default" else {"preset": "skin-soft", "intensity": 0.55,
                                                     "adjust": {"highlights": -0.08, "shadows": 0.06, "contrast": 0.04, "vibrance": 0.02},
-                                                    "details": {"vignette": 0.05}})), quote=True)
+                                                    "details": {"vignette": 0.05}}), quote=True)
+    gattr = "" if grade_cfg is None else f' data-color-grading="{grade}"'   # "grade": null → no WebGL grade (much faster render)
     vids, hosts, cam, sfx = [], [], [], []
     for i, s in enumerate(ep["segments"]):
         vids.append(f'        <!-- {s["id"]} · source {s["src"][0]}–{s["src"][1]} s -->\n'
                     f'        <video id="seg-{s["id"]}" class="clip" src="assets/seg-{s["id"]}.mp4" data-start="{s["v0"]}" '
                     f'data-duration="{s["dur"]}" data-track-index="0" data-has-audio="true" data-volume="{vol}" '
-                    f'data-color-grading="{grade}" playsinline></video>')
+                    f'{gattr} playsinline></video>')
         hosts.append(f'      <div id="scene-{s["id"]}" class="scene" data-composition-id="scene-{s["id"]}" '
                      f'data-composition-src="compositions/scene-{s["id"]}.html" data-start="{s["v0"]}" data-duration="{s["dur"]}" '
                      f'data-track-index="{2 + i % 2}" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 5"></div>')
@@ -508,14 +528,16 @@ def root_html(ep):
             t0 = v(s, max(sh["at"], s["src"][0]))
             t1 = v(s, shots[j + 1]["at"]) if j + 1 < len(shots) else s["v0"] + s["dur"]
             f0 = sh.get("fy", 900 if sh["scale"] < 1.5 else 780)
+            sfx_, sfy_ = s.get("face", ep["face"])
+            fa = f"{sfx_}, {sfy_}"
             if sh.get("move"):
-                cam.append(f'      tl.to("#cam", {{ ...frame({sh["scale"]}, {f0}), duration: {sh["move"]}, ease: "power2.inOut" }}, {t0});')
+                cam.append(f'      tl.to("#cam", {{ ...frame({sh["scale"]}, {f0}, {fa}), duration: {sh["move"]}, ease: "power2.inOut" }}, {t0});')
                 t0 = round(t0 + sh["move"], 3)
             else:
-                cam.append(f'      tl.set("#cam", frame({sh["scale"]}, {f0}), {t0});')
+                cam.append(f'      tl.set("#cam", frame({sh["scale"]}, {f0}, {fa}), {t0});')
             if sh.get("to"):
-                cam.append(f'      tl.to("#cam", {{ ...frame({sh["to"]}, {sh.get("fy_to", f0)}), duration: {round(t1 - t0, 3)}, ease: "none" }}, {t0});')
-        if i > 0:
+                cam.append(f'      tl.to("#cam", {{ ...frame({sh["to"]}, {sh.get("fy_to", f0)}, {fa}), duration: {round(t1 - t0, 3)}, ease: "none" }}, {t0});')
+        if i > 0 and not s.get("continue"):
             cam.append(f"      dipCut({s['v0']});")
             sfx.append((s["v0"] - 0.16, "whoosh-short", 0.57, 0.24 if i % 2 else 0.2))
         for x in s.get("sfx", []):
@@ -544,7 +566,8 @@ def root_html(ep):
       #root {{ position: relative; width: 1080px; height: 1920px; overflow: hidden; }}
       #bg {{ position: absolute; inset: 0; background: {GROUND}; z-index: 0; }}
       /* Camera wrapper: punch-ins and pushes move this, never the media. Plates are {PLATE_W}x{PLATE_H} (3:4). */
-      #cam {{ position: absolute; left: 0; top: 0; width: {PLATE_W}px; height: {PLATE_H}px; transform-origin: 0 0; z-index: 1; }}
+      #cam {{ position: absolute; left: 0; top: 0; width: {PLATE_W}px; height: {PLATE_H}px; transform-origin: 0 0; z-index: 1;
+        -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 160px); mask-image: linear-gradient(180deg, transparent 0, #000 160px); }}
       #cam video, #cam img {{ position: absolute; left: 0; top: 0; width: {PLATE_W}px; height: {PLATE_H}px; object-fit: cover; }}
       #band {{ position: absolute; left: 0; top: 0; width: 1080px; height: 640px; z-index: 2;
         background: linear-gradient(180deg, {NAVY} 0%, rgba(8, 26, 50, 0.95) 34%, rgba(8, 26, 50, 0.6) 64%, rgba(8, 26, 50, 0) 100%); }}
@@ -560,7 +583,7 @@ def root_html(ep):
       <div id="bg"></div>
       <div id="cam">
 {chr(10).join(vids)}
-        <img id="v-still" class="clip" src="assets/speech-last.jpg" alt="" data-start="{ep["speech_end"]}" data-duration="{still_dur}" data-track-index="0" data-color-grading="{grade}" />
+        <img id="v-still" class="clip" src="assets/speech-last.jpg" alt="" data-start="{ep["speech_end"]}" data-duration="{still_dur}" data-track-index="0"{gattr} />
       </div>
       <div id="band"></div>
       <div id="floor"></div>
@@ -576,9 +599,10 @@ def root_html(ep):
       const tl = gsap.timeline({{ paused: true }});
       // Face centre in the {PLATE_W}x{PLATE_H} plate: ({fx}, {fy}). The plate always covers the frame.
       const FX = {fx}, FY = {fy};
-      const frame = (s, fy = 900) => {{
-        const y = Math.min(0, Math.max(1920 - {PLATE_H} * s, fy - FY * s));
-        const x = Math.min(0, Math.max(1080 - {PLATE_W} * s, 540 - FX * s));
+      // fx/fy0: this segment's face in the plate. The plate may drop up to 420 px below the top (under the navy band).
+      const frame = (s, fy = 900, fx0 = FX, fy0 = FY) => {{
+        const y = Math.min(420, Math.max(1920 - {PLATE_H} * s, fy - fy0 * s));
+        const x = Math.min(0, Math.max(1080 - {PLATE_W} * s, 540 - fx0 * s));
         return {{ scale: s, x, y }};
       }};
       const dipCut = (t) => {{
