@@ -93,7 +93,10 @@ def cmd_segments(project):
         a, d = s["src"][0], s["dur"]
         out = os.path.join(project, "assets", f"seg-{s['id']}.mp4")
         # no fade on a seam whose audio carries straight on ("continue": true on the next segment)
-        fades = [f"volume={gain}dB"]
+        g = s.get("gain_db", gain)   # per-segment override: different microphones (MP vs minister)
+        fades = [f"volume={g}dB"]
+        if g > 0:   # lifting quiet broadcast audio: a limiter keeps the peaks under −1 dBTP
+            fades.append("alimiter=limit=0.8:level=disabled")
         if not s.get("continue"):
             fades.append("afade=t=in:d=0.04")
         if not (i + 1 < len(segs) and segs[i + 1].get("continue")):

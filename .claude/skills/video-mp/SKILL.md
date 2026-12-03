@@ -57,7 +57,7 @@ Every time is **source seconds** (the whisper clock). The engine converts these 
 | Key | Meaning |
 | --- | --- |
 | `source`, `crop [w,h,x,y]` (3:4), `face [x,y]` (in the 1080×1440 plate) | Footage and framing |
-| `gain_db` (cut-time), `speech_volume` (render-time) | Loudness |
+| `gain_db` (cut-time; per segment too, a limiter engages above 0 dB), `speech_volume` (render-time) | Loudness. Balance speakers on different microphones per segment, then measure the render |
 | `grade` | media-treatment payload (Natural Portrait; lift exposure/shadows for dim Kamar Khas footage). `null` = no WebGL grade, about 3× faster render (use for long or well-lit footage) |
 | `location`, `location_lt`, `mp {name, name_lines, seat}` | Labels |
 | `transcripts [{file, offset}]` | Whisper JSONs; `offset` = where that wav starts in the recording |

@@ -11,7 +11,8 @@
 - `check`: 0 errors. Warnings kept: `outside_safe_zone` on band cards (the series' standard band at y 196/x 72; it appears here because a long film gets more samples) and `timeline_track_too_dense` (10 cards in the 145 s answer scene).
 - Snapshots read at every card and at both held-frame seams. The minister stays in frame after the crop fix.
 - Second large-v3 passes settled "sekitar pada tahun 2024… 427" and "Timbalan Menteri Pendidikan". "IPTS" and "mod kursus" (whisper: "khususnya") remain flagged.
-- Audio: see the delivery note (render measured with `hyperframes audio`). Measured, not heard.
+- Audio: the source sits around −21 LUFS and the two microphones differ by ~5 dB, so the clips were cut with per-segment gain (YB +4 dB, minister +9 dB) through a limiter. The delivered file measures −15.7 LUFS integrated, −1.1 dBTP, no clipping (the first render was −21.5 LUFS and was redone). Measured, not heard.
+- Delivered MP4: the delivery render (193 MB) re-encoded to H.264 CRF 21 (79 MB) so it fits in git; the audio stream is copied untouched.
 
 ## Weakest shot
 720p source upscaled about 2.1× for the 3:4 plate: soft, especially the YB punch-ins (1.5–1.58). The held frames (13.6 s and 10 s) are static apart from the push. A source at 1080p or higher from the broadcaster would fix both.

@@ -129,6 +129,7 @@ segments = [
    ]},
 ]
 for s in segments:
+    s["gain_db"] = 4 if s["id"].startswith(("a", "b")) else 9   # YB mic is hotter than the minister's
     src = YB if s["id"].startswith(("a", "b")) else MIN
     s["text"] = text(src, *s["src"])
     if s.get("continue"):   # mid-sentence carry-on from the previous segment
@@ -138,7 +139,7 @@ ep = {
   "id": "soalan-tambahan-mybrain",
   "title": "Soalan Tambahan Parit: Program MyBrain (jawapan Menteri Pendidikan Tinggi)",
   "source": "assets/source/soalan.mp4",
-  "crop": YB_CROP, "face": YB_FACE, "gain_db": 0, "speech_volume": 1, "grade": None,
+  "crop": YB_CROP, "face": YB_FACE, "gain_db": 6, "speech_volume": 1,   # source sits around −21 LUFS "grade": None,
   "location": "Dewan Rakyat  |  Parlimen Malaysia", "location_lt": "Soalan tambahan  |  Dewan Rakyat",
   "mp": {"name": "Hj. Muhammad Ismi bin Mat Taib", "name_lines": ["Hj. Muhammad Ismi", "bin Mat Taib"], "seat": "Ahli Parlimen Parit, Perak"},
   "transcripts": [{"file": "assets/source/yb.json", "offset": 258}, {"file": "assets/source/menteri.json", "offset": 332}],
