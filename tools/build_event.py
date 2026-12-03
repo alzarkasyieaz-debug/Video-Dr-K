@@ -66,9 +66,11 @@ def render_shot(spec, i, s, fmt, work):
     if still:  # MVIMG stills carry EXIF rotation that -loop ignores: they are stored upright here
         vf = "format=yuv420p," + vf
     fc = f"[0:v]fps={FPS},{vf},format=yuv420p[v]"
+    tmp = out[:-4] + ".part.mp4"
     cmd = ["ffmpeg", "-nostdin", "-v", "error", "-y", *inp, "-filter_complex", fc, "-map", "[v]",
-           "-frames:v", str(nfr), "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", out]
+           "-frames:v", str(nfr), "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-threads", "2", tmp]
     run(cmd)
+    os.replace(tmp, out)  # atomic: a restart never leaves a half-written shot behind
     return out
 
 
@@ -211,17 +213,21 @@ def main():
         acc += s["dur"]; end = round(acc * FPS); s["_frames"] = end - used; used = end
     if used != total:
         raise SystemExit(f"shots sum to {used/FPS:.3f}s, need {D}s")
-    mix = build_audio(spec, work); print("audio ok")
+    mix = f"{work}/mix.wav"
+    if not (skip and os.path.exists(mix)) or "--remix" in sys.argv:
+        mix = build_audio(spec, work)
+    print("audio ok", flush=True)
     os.makedirs(os.path.join(ROOT, "exports"), exist_ok=True)
     for fmt, label in (("L", "Landskap"), ("P", "Potret")):
         if only and fmt != only:
             continue
-        lst = []
-        for i, s in enumerate(spec["shots"]):
-            p = f"{work}/{fmt}_{i:03d}.mp4"
-            if not (skip and os.path.exists(p)):
-                render_shot(spec, i, s, fmt, work)
-            lst.append(p)
+        from concurrent.futures import ThreadPoolExecutor
+        lst = [f"{work}/{fmt}_{i:03d}.mp4" for i in range(len(spec["shots"]))]
+        todo = [(i, s) for i, s in enumerate(spec["shots"]) if not (skip and os.path.exists(lst[i]))]
+        with ThreadPoolExecutor(int(os.environ.get("JOBS", "3"))) as ex:
+            for f in [ex.submit(render_shot, spec, i, s, fmt, work) for i, s in todo]:
+                f.result()
+        print(fmt, "shots ok", flush=True)
         open(f"{work}/{fmt}.txt", "w").write("".join(f"file '{p}'\n" for p in lst))
         ass = f"{work}/{fmt}.ass"; build_ass(spec, fmt, ass)
         out = os.path.join(ROOT, "exports", f"{name}_{label}_4M.mp4")
@@ -230,7 +236,7 @@ def main():
              "-i", mix, "-vf", vf, "-map", "0:v", "-map", "1:a", "-r", str(FPS), "-frames:v", str(total),
              "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-profile:v", "high", "-pix_fmt", "yuv420p",
              "-c:a", "aac", "-b:a", "192k", "-t", str(D), "-movflags", "+faststart", out])
-        print("wrote", out)
+        print("wrote", out, flush=True)
 
 
 if __name__ == "__main__":
