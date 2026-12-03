@@ -134,6 +134,16 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             add(3, t0, t1, "Box", "{\\fad(900,600)}" + rect(W // 2 - 160, ly, 320, 4, "6AB3D5"))
             if tx.get("sub"):
                 add(3, t0, t1, "Kicker", f"{fad}{{\\pos({W//2},{ly + 50})}}{tx['sub']}")
+        elif tx["kind"] == "end":
+            fd = "{\\fad(900,0)}"
+            add(1, t0, t1, "Box", fd + rect(0, 0, W, H, "261708", "88"))
+            cy = H // 2 if fmt == "L" else 900
+            fs = 74 if fmt == "L" else 80; gap = 92 if fmt == "L" else 100
+            y0 = cy - gap
+            for j, ln in enumerate(tx["lines"]):
+                st = "Gold" if j == len(tx["lines"]) - 1 else "Title"
+                add(3, t0, t1, st, f"{{\\fad({900+200*j},0)\\fs{fs}\\pos({W//2},{int(y0 + gap*j)})}}{ln}")
+            add(3, t0, t1, "Box", "{\\fad(1200,0)}" + rect(W // 2 - 140, int(y0 + gap * 2 + 70), 280, 4, "6AB3D5"))
         elif tx["kind"] == "name":
             if fmt == "L":
                 x, y, w = 110, 820, 700

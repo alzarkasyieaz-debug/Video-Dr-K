@@ -1,0 +1,1330 @@
+{
+ "name": "YB_Ismi_Hari_Anugerah_SRITI_At_Taalim",
+ "media": "/home/user/media_sriti",
+ "duration": 240.0,
+ "shots": [
+  {
+   "src": "VID_20261203_211521.mp4",
+   "in": 180.0,
+   "dur": 3.6,
+   "z": [
+    1.0,
+    1.08
+   ],
+   "lx": 420,
+   "ly": 950,
+   "px": 460,
+   "py": 1000,
+   "pz": 1.15
+  },
+  {
+   "src": "VID_20261203_202731.mp4",
+   "in": 0.5,
+   "dur": 3.4,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "ly": 1250,
+   "py": 1100
+  },
+  {
+   "src": "VID_20261203_203028.mp4",
+   "in": 5.0,
+   "dur": 3.4,
+   "z": [
+    1.02,
+    1.08
+   ],
+   "ly": 1050
+  },
+  {
+   "src": "VID_20261203_203125.mp4",
+   "in": 4.0,
+   "dur": 3.2,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "ly": 1150
+  },
+  {
+   "src": "VID_20261203_203105.mp4",
+   "in": 3.0,
+   "dur": 2.8,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "ly": 1050
+  },
+  {
+   "src": "VID_20261203_201747.mp4",
+   "in": 1.0,
+   "dur": 1.6,
+   "z": [
+    1.0,
+    1.04
+   ],
+   "ly": 1000
+  },
+  {
+   "src": "VID_20261203_201747.mp4",
+   "in": 7.0,
+   "dur": 4.6,
+   "z": [
+    1.0,
+    1.05
+   ],
+   "ly": 1050,
+   "lx": 600
+  },
+  {
+   "src": "MVIMG_20261203_201807.jpg",
+   "in": 0,
+   "dur": 3.2,
+   "z": [
+    1.0,
+    1.07
+   ],
+   "lmode": "fit"
+  },
+  {
+   "src": "VID_20261203_201747.mp4",
+   "in": 22.0,
+   "dur": 3.0,
+   "z": [
+    1.0,
+    1.05
+   ],
+   "ly": 900
+  },
+  {
+   "src": "VID_20261203_202608.mp4",
+   "in": 0.5,
+   "dur": 3.2,
+   "z": [
+    1.0,
+    1.05
+   ],
+   "ly": 1150,
+   "lx": 600
+  },
+  {
+   "src": "MAIN.mp4",
+   "in": 79.9,
+   "dur": 8.0,
+   "z": [
+    1.0,
+    1.05
+   ],
+   "lx": 560,
+   "ly": 700,
+   "px": 560,
+   "py": 900
+  },
+  {
+   "src": "VID_20261203_203028.mp4",
+   "in": 12.0,
+   "dur": 4.0,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "ly": 1050
+  },
+  {
+   "src": "MAIN.mp4",
+   "in": 91.9,
+   "dur": 5.5,
+   "z": [
+    1.02,
+    1.08
+   ],
+   "lz": 1.12,
+   "lx": 580,
+   "ly": 640,
+   "pz": 1.18,
+   "px": 590,
+   "py": 760
+  },
+  {
+   "src": "VID_20261203_202731.mp4",
+   "in": 4.0,
+   "dur": 4.0,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "ly": 1250,
+   "py": 1100
+  },
+  {
+   "src": "MAIN.mp4",
+   "in": 101.4,
+   "dur": 7.35,
+   "z": [
+    1.0,
+    1.05
+   ],
+   "lx": 560,
+   "ly": 700,
+   "px": 560,
+   "py": 900
+  },
+  {
+   "src": "VID_20261203_202433.mp4",
+   "in": 3.0,
+   "dur": 1.8,
+   "z": [
+    1.0,
+    1.05
+   ],
+   "ly": 1150
+  },
+  {
+   "src": "MAIN.mp4",
+   "in": 113.25,
+   "dur": 5.8,
+   "z": [
+    1.02,
+    1.07
+   ],
+   "lx": 560,
+   "ly": 700,
+   "px": 560,
+   "py": 900
+  },
+  {
+   "src": "VID_20261203_203105.mp4",
+   "in": 1.5,
+   "dur": 4.2,
+   "z": [
+    1.0,
+    1.07
+   ],
+   "ly": 1050
+  },
+  {
+   "src": "VID_20261203_211521.mp4",
+   "in": 181.0,
+   "dur": 3.2,
+   "z": [
+    1.0,
+    1.05
+   ],
+   "lx": 420,
+   "ly": 950,
+   "px": 460,
+   "py": 1000,
+   "pz": 1.15
+  },
+  {
+   "src": "MAIN.mp4",
+   "in": 126.45,
+   "dur": 3.0,
+   "z": [
+    1.03,
+    1.08
+   ],
+   "lz": 1.12,
+   "lx": 580,
+   "ly": 640,
+   "pz": 1.18,
+   "px": 590,
+   "py": 760
+  },
+  {
+   "src": "VID_20261203_203028.mp4",
+   "in": 16.0,
+   "dur": 3.4,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "ly": 1050
+  },
+  {
+   "src": "VID_20261203_203125.mp4",
+   "in": 12.0,
+   "dur": 4.5,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "ly": 1150
+  },
+  {
+   "src": "MAIN.mp4",
+   "in": 137.8,
+   "dur": 7.0,
+   "z": [
+    1.0,
+    1.05
+   ],
+   "lx": 560,
+   "ly": 700,
+   "px": 560,
+   "py": 900
+  },
+  {
+   "src": "VID_20261203_203028.mp4",
+   "in": 22.0,
+   "dur": 3.6,
+   "z": [
+    1.02,
+    1.08
+   ],
+   "ly": 1050
+  },
+  {
+   "src": "MAIN.mp4",
+   "in": 148.4,
+   "dur": 5.9,
+   "z": [
+    1.02,
+    1.08
+   ],
+   "lz": 1.12,
+   "lx": 580,
+   "ly": 640,
+   "pz": 1.18,
+   "px": 590,
+   "py": 760
+  },
+  {
+   "src": "VID_20261203_201857.mp4",
+   "in": 10.2,
+   "dur": 1.8,
+   "z": [
+    1.0,
+    1.04
+   ],
+   "ly": 1000
+  },
+  {
+   "src": "VID_20261203_202731.mp4",
+   "in": 8.0,
+   "dur": 3.0,
+   "z": [
+    1.0,
+    1.05
+   ],
+   "ly": 1250,
+   "py": 1100
+  },
+  {
+   "src": "MAIN.mp4",
+   "in": 159.1,
+   "dur": 3.7,
+   "z": [
+    1.0,
+    1.05
+   ],
+   "lx": 560,
+   "ly": 700,
+   "px": 560,
+   "py": 900
+  },
+  {
+   "src": "VID_20261203_203447.mp4",
+   "in": 3.0,
+   "dur": 4.9,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "ly": 900,
+   "px": 520
+  },
+  {
+   "src": "VID_20261203_203125.mp4",
+   "in": 0.5,
+   "dur": 3.8,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "ly": 1150
+  },
+  {
+   "src": "MAIN.mp4",
+   "in": 348.55,
+   "dur": 6.5,
+   "z": [
+    1.0,
+    1.05
+   ],
+   "lx": 560,
+   "ly": 700,
+   "px": 560,
+   "py": 900
+  },
+  {
+   "src": "MVIMG_20261203_201811.jpg",
+   "in": 0,
+   "dur": 3.5,
+   "z": [
+    1.0,
+    1.07
+   ],
+   "lmode": "fit"
+  },
+  {
+   "src": "MAIN.mp4",
+   "in": 358.55,
+   "dur": 6.5,
+   "z": [
+    1.02,
+    1.08
+   ],
+   "lz": 1.12,
+   "lx": 580,
+   "ly": 640,
+   "pz": 1.18,
+   "px": 590,
+   "py": 760
+  },
+  {
+   "src": "VID_20261203_203125.mp4",
+   "in": 20.0,
+   "dur": 3.5,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "ly": 1150
+  },
+  {
+   "src": "MAIN.mp4",
+   "in": 368.55,
+   "dur": 6.85,
+   "z": [
+    1.0,
+    1.05
+   ],
+   "lx": 560,
+   "ly": 700,
+   "px": 560,
+   "py": 900
+  },
+  {
+   "src": "VID_20261203_202433.mp4",
+   "in": 10.0,
+   "dur": 2.6,
+   "z": [
+    1.0,
+    1.05
+   ],
+   "ly": 1150
+  },
+  {
+   "src": "MAIN.mp4",
+   "in": 1004.3,
+   "dur": 6.5,
+   "z": [
+    1.0,
+    1.05
+   ],
+   "lx": 560,
+   "ly": 700,
+   "px": 560,
+   "py": 900
+  },
+  {
+   "src": "VID_20261203_202731.mp4",
+   "in": 1.0,
+   "dur": 3.5,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "ly": 1250,
+   "py": 1100
+  },
+  {
+   "src": "MAIN.mp4",
+   "in": 1014.3,
+   "dur": 5.0,
+   "z": [
+    1.02,
+    1.08
+   ],
+   "lz": 1.12,
+   "lx": 580,
+   "ly": 640,
+   "pz": 1.18,
+   "px": 590,
+   "py": 760
+  },
+  {
+   "src": "VID_20261203_203028.mp4",
+   "in": 26.0,
+   "dur": 3.5,
+   "z": [
+    1.02,
+    1.08
+   ],
+   "ly": 1050
+  },
+  {
+   "src": "MAIN.mp4",
+   "in": 1022.8,
+   "dur": 7.45,
+   "z": [
+    1.0,
+    1.05
+   ],
+   "lx": 560,
+   "ly": 700,
+   "px": 560,
+   "py": 900
+  },
+  {
+   "src": "VID_20261203_202914.mp4",
+   "in": 3.0,
+   "dur": 1.15,
+   "z": [
+    1.0,
+    1.05
+   ],
+   "ly": 1100
+  },
+  {
+   "src": "MAIN.mp4",
+   "in": 1047.05,
+   "dur": 6.5,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "lx": 560,
+   "ly": 700,
+   "px": 560,
+   "py": 900
+  },
+  {
+   "src": "VID_20261203_203028.mp4",
+   "in": 8.0,
+   "dur": 3.6,
+   "z": [
+    1.02,
+    1.08
+   ],
+   "ly": 1050
+  },
+  {
+   "src": "MAIN.mp4",
+   "in": 1057.15,
+   "dur": 2.35,
+   "z": [
+    1.02,
+    1.07
+   ],
+   "lz": 1.12,
+   "lx": 580,
+   "ly": 640,
+   "pz": 1.18,
+   "px": 590,
+   "py": 760
+  },
+  {
+   "src": "VID_20261203_202914.mp4",
+   "in": 6.0,
+   "dur": 2.75,
+   "z": [
+    1.0,
+    1.04
+   ],
+   "ly": 1100
+  },
+  {
+   "src": "MAIN.mp4",
+   "in": 1088.1,
+   "dur": 11.65,
+   "z": [
+    1.06,
+    1.22
+   ],
+   "lx": 580,
+   "ly": 660,
+   "px": 580,
+   "py": 820
+  },
+  {
+   "src": "VID_20261203_210529.mp4",
+   "in": 72.0,
+   "dur": 2.6,
+   "z": [
+    1.0,
+    1.05
+   ],
+   "lx": 540,
+   "ly": 900,
+   "px": 600,
+   "py": 950,
+   "pz": 1.2
+  },
+  {
+   "src": "VID_20261203_210529.mp4",
+   "in": 161.0,
+   "dur": 2.55,
+   "z": [
+    1.0,
+    1.07
+   ],
+   "lx": 480,
+   "ly": 900,
+   "px": 520,
+   "py": 950,
+   "pz": 1.2
+  },
+  {
+   "src": "VID_20261203_211521.mp4",
+   "in": 182.5,
+   "dur": 3.5,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "lx": 540,
+   "ly": 1000,
+   "pz": 1.45,
+   "px": 560,
+   "py": 1050
+  },
+  {
+   "src": "VID_20261203_211521.mp4",
+   "in": 188.0,
+   "dur": 4.2,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "lx": 540,
+   "ly": 1000,
+   "pz": 1.45,
+   "px": 560,
+   "py": 1050
+  },
+  {
+   "src": "VID_20261203_211521.mp4",
+   "in": 261.5,
+   "dur": 3.8,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "lx": 540,
+   "ly": 1000,
+   "pz": 1.45,
+   "px": 560,
+   "py": 1050
+  },
+  {
+   "src": "VID_20261203_211521.mp4",
+   "in": 287.0,
+   "dur": 3.6,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "lx": 540,
+   "ly": 1000,
+   "pz": 1.45,
+   "px": 560,
+   "py": 1050
+  },
+  {
+   "src": "VID_20261203_211521.mp4",
+   "in": 303.5,
+   "dur": 3.6,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "lx": 540,
+   "ly": 1000,
+   "pz": 1.45,
+   "px": 560,
+   "py": 1050
+  },
+  {
+   "src": "VID_20261203_211521.mp4",
+   "in": 328.5,
+   "dur": 3.4,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "lx": 540,
+   "ly": 1000,
+   "pz": 1.45,
+   "px": 560,
+   "py": 1050
+  },
+  {
+   "src": "VID_20261203_211521.mp4",
+   "in": 391.5,
+   "dur": 3.9,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "lx": 540,
+   "ly": 1000,
+   "pz": 1.45,
+   "px": 560,
+   "py": 1050
+  },
+  {
+   "src": "VID_20261203_211521.mp4",
+   "in": 395.4,
+   "dur": 5.0,
+   "z": [
+    1.0,
+    1.08
+   ],
+   "lx": 540,
+   "ly": 1000,
+   "pz": 1.45,
+   "px": 560,
+   "py": 1050
+  }
+ ],
+ "audio": [
+  {
+   "src": "MAIN.mp4",
+   "in": 79.9,
+   "out": 108.75,
+   "at": 32.0,
+   "kind": "speech",
+   "gain": 0
+  },
+  {
+   "src": "MAIN.mp4",
+   "in": 112.05,
+   "out": 136.75,
+   "at": 61.45,
+   "kind": "speech",
+   "gain": 0
+  },
+  {
+   "src": "MAIN.mp4",
+   "in": 137.8,
+   "out": 167.4,
+   "at": 86.75,
+   "kind": "speech",
+   "gain": 0
+  },
+  {
+   "src": "MAIN.mp4",
+   "in": 345.05,
+   "out": 375.4,
+   "at": 116.95,
+   "kind": "speech",
+   "gain": 0
+  },
+  {
+   "src": "MAIN.mp4",
+   "in": 1002.3,
+   "out": 1030.25,
+   "at": 147.9,
+   "kind": "speech",
+   "gain": 0
+  },
+  {
+   "src": "MAIN.mp4",
+   "in": 1047.05,
+   "out": 1060.5,
+   "at": 177.0,
+   "kind": "speech",
+   "gain": 0
+  },
+  {
+   "src": "MAIN.mp4",
+   "in": 1086.9,
+   "out": 1099.75,
+   "at": 191.0,
+   "kind": "speech",
+   "gain": 0
+  },
+  {
+   "src": "MAIN.mp4",
+   "in": 1099.75,
+   "out": 1104.25,
+   "at": 203.8499999999999,
+   "kind": "nat",
+   "gain": -3,
+   "fi": 0.05,
+   "fo": 2.5
+  },
+  {
+   "src": "VID_20261203_211521.mp4",
+   "in": 180.0,
+   "out": 183.6,
+   "at": 0.0,
+   "kind": "nat",
+   "gain": -16,
+   "fi": 0.15,
+   "fo": 0.2
+  },
+  {
+   "src": "VID_20261203_202731.mp4",
+   "in": 0.5,
+   "out": 3.9,
+   "at": 3.6,
+   "kind": "nat",
+   "gain": -16,
+   "fi": 0.15,
+   "fo": 0.2
+  },
+  {
+   "src": "VID_20261203_203028.mp4",
+   "in": 5.0,
+   "out": 8.4,
+   "at": 7.0,
+   "kind": "nat",
+   "gain": -16,
+   "fi": 0.15,
+   "fo": 0.2
+  },
+  {
+   "src": "VID_20261203_203125.mp4",
+   "in": 4.0,
+   "out": 7.2,
+   "at": 10.4,
+   "kind": "nat",
+   "gain": -16,
+   "fi": 0.15,
+   "fo": 0.2
+  },
+  {
+   "src": "VID_20261203_203105.mp4",
+   "in": 3.0,
+   "out": 5.8,
+   "at": 13.6,
+   "kind": "nat",
+   "gain": -16,
+   "fi": 0.15,
+   "fo": 0.2
+  },
+  {
+   "src": "VID_20261203_201747.mp4",
+   "in": 1.0,
+   "out": 2.6,
+   "at": 16.4,
+   "kind": "nat",
+   "gain": -16,
+   "fi": 0.15,
+   "fo": 0.2
+  },
+  {
+   "src": "VID_20261203_201747.mp4",
+   "in": 7.0,
+   "out": 11.6,
+   "at": 18.0,
+   "kind": "nat",
+   "gain": -16,
+   "fi": 0.15,
+   "fo": 0.2
+  },
+  {
+   "src": "VID_20261203_201747.mp4",
+   "in": 22.0,
+   "out": 25.0,
+   "at": 25.8,
+   "kind": "nat",
+   "gain": -16,
+   "fi": 0.15,
+   "fo": 0.2
+  },
+  {
+   "src": "VID_20261203_202608.mp4",
+   "in": 0.5,
+   "out": 3.7,
+   "at": 28.8,
+   "kind": "nat",
+   "gain": -16,
+   "fi": 0.15,
+   "fo": 0.2
+  },
+  {
+   "src": "VID_20261203_210529.mp4",
+   "in": 72.0,
+   "out": 74.6,
+   "at": 203.85,
+   "kind": "nat",
+   "gain": -30,
+   "fi": 0.15,
+   "fo": 0.2
+  },
+  {
+   "src": "VID_20261203_210529.mp4",
+   "in": 161.0,
+   "out": 163.55,
+   "at": 206.45,
+   "kind": "nat",
+   "gain": -30,
+   "fi": 0.15,
+   "fo": 0.2
+  },
+  {
+   "src": "VID_20261203_211521.mp4",
+   "in": 182.5,
+   "out": 186.0,
+   "at": 209.0,
+   "kind": "nat",
+   "gain": -9,
+   "fi": 0.15,
+   "fo": 0.2
+  },
+  {
+   "src": "VID_20261203_211521.mp4",
+   "in": 188.0,
+   "out": 192.2,
+   "at": 212.5,
+   "kind": "nat",
+   "gain": -9,
+   "fi": 0.15,
+   "fo": 0.2
+  },
+  {
+   "src": "VID_20261203_211521.mp4",
+   "in": 261.5,
+   "out": 265.3,
+   "at": 216.7,
+   "kind": "nat",
+   "gain": -9,
+   "fi": 0.15,
+   "fo": 0.2
+  },
+  {
+   "src": "VID_20261203_211521.mp4",
+   "in": 287.0,
+   "out": 290.6,
+   "at": 220.5,
+   "kind": "nat",
+   "gain": -9,
+   "fi": 0.15,
+   "fo": 0.2
+  },
+  {
+   "src": "VID_20261203_211521.mp4",
+   "in": 303.5,
+   "out": 307.1,
+   "at": 224.1,
+   "kind": "nat",
+   "gain": -9,
+   "fi": 0.15,
+   "fo": 0.2
+  },
+  {
+   "src": "VID_20261203_211521.mp4",
+   "in": 328.5,
+   "out": 331.9,
+   "at": 227.7,
+   "kind": "nat",
+   "gain": -9,
+   "fi": 0.15,
+   "fo": 0.2
+  },
+  {
+   "src": "VID_20261203_211521.mp4",
+   "in": 391.5,
+   "out": 395.4,
+   "at": 231.1,
+   "kind": "nat",
+   "gain": -9,
+   "fi": 0.15,
+   "fo": 0.2
+  },
+  {
+   "src": "VID_20261203_211521.mp4",
+   "in": 395.4,
+   "out": 400.4,
+   "at": 235.0,
+   "kind": "nat",
+   "gain": -9,
+   "fi": 0.15,
+   "fo": 0.2
+  }
+ ],
+ "music": {
+  "src": "bed.wav",
+  "gain": 0,
+  "fade_in": 2.5,
+  "fade_out": 4.0,
+  "env": [
+   [
+    0,
+    -15
+   ],
+   [
+    30,
+    -15
+   ],
+   [
+    33,
+    -27
+   ],
+   [
+    201,
+    -27
+   ],
+   [
+    205,
+    -16
+   ],
+   [
+    233,
+    -16
+   ],
+   [
+    240,
+    -16
+   ]
+  ]
+ },
+ "subs": [
+  {
+   "t0": 32.37,
+   "t1": 34.06,
+   "text": "Alhamdulillah, kita bertemu pada hari ini."
+  },
+  {
+   "t0": 34.1,
+   "t1": 37.06,
+   "text": "Firman Allah Taala:"
+  },
+  {
+   "t0": 37.1,
+   "t1": 38.94,
+   "text": "A'uzubillahi minasy syaitanir rajim."
+  },
+  {
+   "t0": 38.98,
+   "t1": 41.07,
+   "text": "Yarfa'illahullazina amanu minkum,"
+  },
+  {
+   "t0": 41.11,
+   "t1": 46.86,
+   "text": "wallazina utul 'ilma darajat. Diangkat,"
+  },
+  {
+   "t0": 46.9,
+   "t1": 50.07,
+   "text": "Allah mengangkat darjat bagi orang-orang"
+  },
+  {
+   "t0": 50.11,
+   "t1": 52.06,
+   "text": "yang beriman di kalangan kamu,"
+  },
+  {
+   "t0": 52.1,
+   "t1": 57.06,
+   "text": "dan orang-orang yang memiliki ilmu,"
+  },
+  {
+   "t0": 57.1,
+   "t1": 58.06,
+   "text": "dengan darjat-darjat"
+  },
+  {
+   "t0": 58.1,
+   "t1": 59.06,
+   "text": "ketinggian yang banyak."
+  },
+  {
+   "t0": 59.1,
+   "t1": 61.1,
+   "text": "Sadaqallahul 'azim."
+  },
+  {
+   "t0": 61.45,
+   "t1": 62.35,
+   "text": "Pertama-tamanya,"
+  },
+  {
+   "t0": 61.8,
+   "t1": 64.43,
+   "text": "saya mengucapkan setinggi-tinggi"
+  },
+  {
+   "t0": 64.47,
+   "t1": 68.44,
+   "text": "penghargaan kepada pihak sekolah,"
+  },
+  {
+   "t0": 69.4,
+   "t1": 71.78,
+   "text": "guru-guru yang telah menjayakan"
+  },
+  {
+   "t0": 71.82,
+   "t1": 75.05,
+   "text": "majlis Hari Anugerah Kecemerlangan"
+  },
+  {
+   "t0": 75.25,
+   "t1": 78.36,
+   "text": "SRITI At-Taalim pada malam ini,"
+  },
+  {
+   "t0": 78.4,
+   "t1": 81.36,
+   "text": "beserta anak-anak murid,"
+  },
+  {
+   "t0": 81.4,
+   "t1": 86.4,
+   "text": "juga kerjasama daripada ibu bapa."
+  },
+  {
+   "t0": 86.95,
+   "t1": 90.86,
+   "text": "Pesan saya kepada anak-anak: pertama,"
+  },
+  {
+   "t0": 90.9,
+   "t1": 93.21,
+   "text": "belajarlah bersungguh-sungguh."
+  },
+  {
+   "t0": 93.95,
+   "t1": 96.51,
+   "text": "Belajar sampai jadi pakar"
+  },
+  {
+   "t0": 96.55,
+   "t1": 99.91,
+   "text": "dalam bidang yang kita ceburi."
+  },
+  {
+   "t0": 99.95,
+   "t1": 103.33,
+   "text": "Budayakan kecemerlangan,"
+  },
+  {
+   "t0": 105.4,
+   "t1": 109.73,
+   "text": "budayakan suka membaca,"
+  },
+  {
+   "t0": 110.95,
+   "t1": 116.6,
+   "text": "budayakan kebiasaan untuk bertanya guru."
+  },
+  {
+   "t0": 116.95,
+   "t1": 120.69,
+   "text": "Bagi ibu bapa, pesan saya untuk kita:"
+  },
+  {
+   "t0": 120.73,
+   "t1": 122.86,
+   "text": "ambil berat anak-anak kita,"
+  },
+  {
+   "t0": 122.9,
+   "t1": 126.86,
+   "text": "berikan belaian kasih sayang untuk mereka."
+  },
+  {
+   "t0": 126.9,
+   "t1": 128.86,
+   "text": "Mendidik dan mengajar anak-anak"
+  },
+  {
+   "t0": 128.9,
+   "t1": 131.15,
+   "text": "bukan hanya tanggungjawab ibu."
+  },
+  {
+   "t0": 132.9,
+   "t1": 134.26,
+   "text": "Mendidik anak-anak juga"
+  },
+  {
+   "t0": 134.3,
+   "t1": 136.15,
+   "text": "adalah tanggungjawab bapa."
+  },
+  {
+   "t0": 136.9,
+   "t1": 137.86,
+   "text": "Dan mendidik anak-anak"
+  },
+  {
+   "t0": 137.9,
+   "t1": 139.86,
+   "text": "ini bukan ikut mood kita:"
+  },
+  {
+   "t0": 139.9,
+   "t1": 141.66,
+   "text": "ada mood kita ajar,"
+  },
+  {
+   "t0": 141.7,
+   "t1": 142.6,
+   "text": "tak ada mood kita tak ajar."
+  },
+  {
+   "t0": 143.9,
+   "t1": 145.86,
+   "text": "Mendidik anak-anak ini tanggungjawab"
+  },
+  {
+   "t0": 145.9,
+   "t1": 147.55,
+   "text": "bersama ibu dan bapa."
+  },
+  {
+   "t0": 147.9,
+   "t1": 151.78,
+   "text": "Jadi, secara keseluruhan saya sangat"
+  },
+  {
+   "t0": 151.82,
+   "t1": 153.56,
+   "text": "berpuas hati dengan pencapaian."
+  },
+  {
+   "t0": 153.6,
+   "t1": 155.51,
+   "text": "Namun kita kena usahakan lagi"
+  },
+  {
+   "t0": 155.55,
+   "t1": 157.8,
+   "text": "kecemerlangan yang berganda,"
+  },
+  {
+   "t0": 157.84,
+   "t1": 160.31,
+   "text": "mencontohi contoh-contoh"
+  },
+  {
+   "t0": 160.65,
+   "t1": 165.56,
+   "text": "yang ada di sekeliling kita,"
+  },
+  {
+   "t0": 165.6,
+   "t1": 168.74,
+   "text": "supaya kita dapat kecemerlangan"
+  },
+  {
+   "t0": 169.12,
+   "t1": 172.56,
+   "text": "tahap yang semaksimal mungkin,"
+  },
+  {
+   "t0": 172.6,
+   "t1": 174.7,
+   "text": "untuk kebaikan kita dan"
+  },
+  {
+   "t0": 174.74,
+   "t1": 176.1,
+   "text": "keluarga kita, insyaAllah."
+  },
+  {
+   "t0": 177.25,
+   "t1": 180.87,
+   "text": "Anak merpati terbang ke hulu,"
+  },
+  {
+   "t0": 180.91,
+   "t1": 183.91,
+   "text": "hinggap sebentar di pohon ara."
+  },
+  {
+   "t0": 183.95,
+   "t1": 187.13,
+   "text": "Wahai murid, tuntutlah ilmu,"
+  },
+  {
+   "t0": 187.17,
+   "t1": 190.7,
+   "text": "pelihara adab, santuni saudara."
+  },
+  {
+   "t0": 191.1,
+   "t1": 193.79,
+   "text": "Jadi, saya dengan lafaz Bismillahirrahmanirrahim"
+  },
+  {
+   "t0": 194.1,
+   "t1": 196.5,
+   "text": "merasmikan Hari Anugerah Kecemerlangan"
+  },
+  {
+   "t0": 196.54,
+   "t1": 198.63,
+   "text": "bagi SRITI At-Taalim Seri Iskandar."
+  },
+  {
+   "t0": 198.67,
+   "t1": 200.06,
+   "text": "Siru 'ala barakatillah."
+  },
+  {
+   "t0": 200.1,
+   "t1": 203.98,
+   "text": "Assalamualaikum warahmatullahi wabarakatuh."
+  }
+ ],
+ "texts": [
+  {
+   "kind": "title",
+   "t0": 18.0,
+   "t1": 31.4,
+   "kicker": "MAJLIS",
+   "lines": [
+    "HARI ANUGERAH",
+    "SRITI AT-TAALIM",
+    "SERI ISKANDAR"
+   ],
+   "sub": "3 DISEMBER 2026"
+  },
+  {
+   "kind": "name",
+   "t0": 33.0,
+   "t1": 39.5,
+   "name": "YB USTAZ ISMI",
+   "role": "MERASMIKAN HARI ANUGERAH KECEMERLANGAN"
+  },
+  {
+   "kind": "label",
+   "t0": 49.6,
+   "t1": 53.4,
+   "text": "SURAH AL-MUJADILAH : 11"
+  },
+  {
+   "kind": "label",
+   "t0": 191.2,
+   "t1": 196.0,
+   "text": "LAFAZ PERASMIAN"
+  },
+  {
+   "kind": "label",
+   "t0": 209.4,
+   "t1": 213.5,
+   "text": "PENYAMPAIAN ANUGERAH"
+  },
+  {
+   "kind": "end",
+   "t0": 235.4,
+   "t1": 240.0,
+   "lines": [
+    "HARI ANUGERAH",
+    "SRITI AT-TAALIM",
+    "SERI ISKANDAR"
+   ]
+  }
+ ]
+}
