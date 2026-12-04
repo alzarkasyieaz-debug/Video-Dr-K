@@ -99,8 +99,8 @@ Lafaz perasmian ditemui dan dikekalkan lengkap:
 | 3:40.5–3:44.1 | YB menyampaikan anugerah di pentas | `VID_20261203_211521.mp4` @ 4:47.0 |
 | 3:44.1–3:47.7 | YB menyampaikan anugerah di pentas | `VID_20261203_211521.mp4` @ 5:03.5 |
 | 3:47.7–3:51.1 | YB menyampaikan anugerah di pentas | `VID_20261203_211521.mp4` @ 5:28.5 |
-| 3:51.1–3:55.0 | YB menyampaikan anugerah di pentas | `VID_20261203_211521.mp4` @ 6:31.5 |
-| 3:55.0–4:00.0 | YB menyampaikan anugerah di pentas | `VID_20261203_211521.mp4` @ 6:35.4 |
+| 3:51.1–3:55.0 | YB menyampaikan anugerah di pentas | `VID_20261203_211521.mp4` @ 3:22.8 |
+| 3:55.0–4:00.0 | YB menyampaikan anugerah di pentas | `VID_20261203_211521.mp4` @ 3:49.4 |
 
 ## Audio
 - Suara YB: highpass 80 Hz, pengurangan hingar ringan, kompresor, loudnorm −16 LUFS. Hasil akhir −15.5 LUFS.
