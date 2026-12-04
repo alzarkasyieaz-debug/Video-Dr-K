@@ -256,10 +256,10 @@ add(B(V + "211521.mp4", 261.5, 3.8, z=[1.0, 1.06], **AW))
 add(B(V + "211521.mp4", 287.0, 3.6, z=[1.0, 1.06], **AW))
 add(B(V + "211521.mp4", 303.5, 3.6, z=[1.0, 1.06], **AW))
 add(B(V + "211521.mp4", 328.5, 3.4, z=[1.0, 1.06], **AW))
-add(B(V + "211521.mp4", 391.5, 3.9, z=[1.0, 1.06], **AW))
+add(B(V + "211521.mp4", 202.8, 3.9, z=[1.0, 1.06], **AW))
 # 3:54-4:00 closing
 used = sum(s["dur"] for s in S)
-add(B(V + "211521.mp4", 395.4, round(D - used, 3), z=[1.0, 1.08], **AW))
+add(B(V + "211521.mp4", 229.4, round(D - used, 3), z=[1.0, 1.08], **AW))
 
 # natural sound: opening ambience and the award ceremony (applause, the hall)
 nat = []
