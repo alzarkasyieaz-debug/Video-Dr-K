@@ -207,7 +207,7 @@ s2a, s2b, s2at, s2t = placed["S2"]
 add(B(V + "202433.mp4", 3.0, round(s2at + 1.2 - s1t, 3), z=[1.0, 1.05], ly=1150))
 add(M("S2", s2at + 1.2, s2at + 7.0, z=[1.02, 1.07], **YB_L, **YB_P))
 add(B(V + "203105.mp4", 1.5, 4.2, z=[1.0, 1.07], ly=1050))                                      # guru-guru
-add(B(V + "211521.mp4", 181.0, 3.2, z=[1.0, 1.05], lx=420, ly=950, px=460, py=1000, pz=1.15))  # majlis
+add(B(V + "211015.mp4", 3.0, 3.2, z=[1.0, 1.05], lx=420, ly=950, px=460, py=1000, pz=1.15))  # majlis: the stage
 add(M("S2", s2at + 14.4, s2at + 17.4, z=[1.03, 1.08], **CLOSE))
 add(B(V + "203028.mp4", 16.0, 3.4, z=[1.0, 1.06], ly=1050))                                     # anak-anak murid
 add(B(V + "203125.mp4", 12.0, round(s2t - (s2at + 20.8) + 0.6, 3), z=[1.0, 1.06], ly=1150))    # ibu bapa

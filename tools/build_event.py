@@ -65,7 +65,7 @@ def render_shot(spec, i, s, fmt, work):
     vf = shot_filter(s, fmt)
     if still:  # MVIMG stills carry EXIF rotation that -loop ignores: they are stored upright here
         vf = "format=yuv420p," + vf
-    fc = f"[0:v]fps={FPS},{vf},format=yuv420p[v]"
+    fc = f"[0:v]fps={FPS},{vf},format=yuv420p,tpad=stop_mode=clone:stop_duration=3[v]"  # never short
     tmp = out[:-4] + ".part.mp4"
     cmd = ["ffmpeg", "-nostdin", "-v", "error", "-y", *inp, "-filter_complex", fc, "-map", "[v]",
            "-frames:v", str(nfr), "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-threads", "2", tmp]
@@ -82,9 +82,9 @@ def ass_time(t):
 def build_ass(spec, fmt, path):
     W, H = (1920, 1080) if fmt == "L" else (1080, 1920)
     if fmt == "L":
-        sub = "Montserrat ExtraBold,52,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0.5,0,1,4,1.5,2,160,160,62,1"
+        sub = "Montserrat ExtraBold,66,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0.5,0,1,5,2,2,150,150,58,1"
     else:  # above the app UI zone (bottom ~ 420 px) and below faces
-        sub = "Montserrat ExtraBold,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0.5,0,1,5,2,2,90,90,470,1"
+        sub = "Montserrat ExtraBold,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0.5,0,1,6,2,2,80,80,450,1"
     hdr = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {W}
@@ -98,10 +98,10 @@ Style: Sub,{sub}
 Style: Kicker,Montserrat SemiBold,{34 if fmt=='L' else 40},&H006AB3D5,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,8,0,1,0,0,5,0,0,0,1
 Style: Title,Montserrat Black,{104 if fmt=='L' else 112},&H00FFFFFF,&H00FFFFFF,&H00261708,&H80000000,0,0,0,0,100,100,3,0,1,0,4,5,0,0,0,1
 Style: Gold,Montserrat Black,{88 if fmt=='L' else 92},&H006AB3D5,&H00FFFFFF,&H00261708,&H80000000,0,0,0,0,100,100,3,0,1,0,4,5,0,0,0,1
-Style: Name,Montserrat ExtraBold,{50 if fmt=='L' else 54},&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,0,7,0,0,0,1
-Style: Role,Montserrat SemiBold,{30 if fmt=='L' else 32},&H006BE1FF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,2,0,1,0,0,7,0,0,0,1
+Style: Name,Montserrat ExtraBold,{60 if fmt=='L' else 62},&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,0,7,0,0,0,1
+Style: Role,Montserrat SemiBold,{32 if fmt=='L' else 32},&H006BE1FF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,2,0,1,0,0,7,0,0,0,1
 Style: Box,Montserrat SemiBold,10,&H00261708,&H00261708,&H00261708,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
-Style: Label,Montserrat ExtraBold,{40 if fmt=='L' else 44},&H006AB3D5,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,6,0,1,0,3,5,0,0,0,1
+Style: Label,Montserrat ExtraBold,{40 if fmt=='L' else 42},&H006AB3D5,&H00FFFFFF,&H30261708,&H00000000,0,0,0,0,100,100,5,0,3,18,0,5,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -138,7 +138,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                 add(3, t0, t1, "Kicker", f"{fad}{{\\pos({W//2},{ly + 50})}}{tx['sub']}")
         elif tx["kind"] == "end":
             fd = "{\\fad(900,0)}"
-            add(1, t0, t1, "Box", fd + rect(0, 0, W, H, "261708", "88"))
+            add(1, t0, t1, "Box", fd + rect(0, 0, W, H, "261708", "50"))
             cy = H // 2 if fmt == "L" else 900
             fs = 74 if fmt == "L" else 80; gap = 92 if fmt == "L" else 100
             y0 = cy - gap
@@ -148,19 +148,18 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             add(3, t0, t1, "Box", "{\\fad(1200,0)}" + rect(W // 2 - 140, int(y0 + gap * 2 + 70), 280, 4, "6AB3D5"))
         elif tx["kind"] == "name":
             if fmt == "L":
-                x, y, w = 110, 820, 700
+                x, y, w = 110, 690, 860
             else:
-                x, y, w = 70, 1150, 760
+                x, y, w = 60, 1130, 880
             fd = "{\\fad(400,400)}"
-            add(4, t0, t1, "Box", fd + rect(x, y, 10, 118, "6AB3D5"))
-            add(4, t0, t1, "Box", fd + rect(x + 10, y, w, 118, "261708", "28"))
-            add(5, t0, t1, "Name", fd + f"{{\\pos({x+38},{y+14})}}{tx['name']}")
-            add(5, t0, t1, "Role", fd + f"{{\\pos({x+40},{y+74})}}{tx['role']}")
+            add(4, t0, t1, "Box", fd + rect(x, y, 12, 138, "6AB3D5"))
+            add(4, t0, t1, "Box", fd + rect(x + 12, y, w + 40, 138, "261708", "20"))
+            add(5, t0, t1, "Name", fd + f"{{\\pos({x+42},{y+14})}}{tx['name']}")
+            add(5, t0, t1, "Role", fd + f"{{\\pos({x+44},{y+88})}}{tx['role']}")
         elif tx["kind"] == "label":
             y = 150 if fmt == "L" else 330
             fd = "{\\fad(500,500)}"
             add(4, t0, t1, "Label", fd + f"{{\\pos({W//2},{y})}}{tx['text']}")
-            add(4, t0, t1, "Box", fd + rect(W // 2 - 70, y + 38, 140, 3, "6AB3D5"))
     for s in spec.get("subs", []):
         add(0, s["t0"], s["t1"], "Sub", s["text"].replace("\n", "\\N"))
     open(path, "w").write(hdr + "\n".join(ev) + "\n")
