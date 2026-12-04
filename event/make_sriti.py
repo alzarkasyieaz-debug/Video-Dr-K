@@ -171,8 +171,8 @@ def M(seg, start, end, **fr):
 
 # framing presets (source px of the upright 1080x1920 frame)
 YB_L = {"lx": 560, "ly": 700}                    # head + shoulders over the podium
-YB_P = {"px": 560, "py": 900}
-CLOSE = {"lz": 1.12, "lx": 580, "ly": 640, "pz": 1.18, "px": 590, "py": 760}
+YB_P = {"px": 560, "py": 760, "pz": 1.28}
+CLOSE = {"lz": 1.12, "lx": 580, "ly": 640, "pz": 1.45, "px": 590, "py": 700}
 AW = {"lx": 540, "ly": 1000, "pz": 1.45, "px": 560, "py": 1050}   # award handover on stage
 
 
@@ -244,7 +244,7 @@ add(B(V + "203028.mp4", 8.0, 3.6, z=[1.02, 1.08], ly=1050))                     
 add(M("PANTUN", pat + 10.1, pt - 1.0, z=[1.02, 1.07], **CLOSE))
 la, lb, lat, lt = placed["LAFAZ"]
 add(B(V + "202914.mp4", 6.0, round(lat + 1.2 - (pt - 1.0), 3), z=[1.0, 1.04], ly=1100))         # VIPs listen (J/L cut)
-add(M("LAFAZ", lat + 1.2, lt, z=[1.06, 1.22], lx=580, ly=660, px=580, py=820))                 # slow push-in
+add(M("LAFAZ", lat + 1.2, lt, z=[1.06, 1.22], lx=580, ly=660, px=580, py=720, pz=1.3))                 # slow push-in
 # reveal: YB sprays the board and the title appears
 REV0 = round(lt, 3)
 add(B(V + "210529.mp4", 72.0, 2.6, z=[1.0, 1.05], lx=540, ly=900, px=600, py=950, pz=1.2))
